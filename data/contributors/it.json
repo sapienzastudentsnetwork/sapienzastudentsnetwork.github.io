@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-08T10:30:23Z",
-  "source_commit": "5b646caf96216a948388117157e6ff463821b2de",
+  "generated_at": "2026-12-01T21:23:25Z",
+  "source_commit": "25059e6f435a76f329f02a6014ea23ba86fc7875",
   "contributors": [
     {
       "name": "matypist",
@@ -29,10 +29,10 @@
       "rank": 2
     },
     {
-      "name": "Exyss",
-      "github": "https://github.com/Exyss",
+      "name": "simbianco",
+      "github": "https://github.com/simbianco",
       "avatar": "https://avatars.githubusercontent.com/u/65043207?v=4",
-      "initials": "E",
+      "initials": "S",
       "unresolved": false,
       "commits": 13,
       "additions": 341,
