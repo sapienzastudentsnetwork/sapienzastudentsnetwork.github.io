@@ -1,5 +1,5 @@
 {
-    "date_range": "Monday 30 November 2026 - Friday 04 December 2026",
+    "date_range": "Monday 07 December 2026 - Friday 11 December 2026",
     "timetables": {
         "monday": {
             "08:00-09:00": "10627173 MODELS OF COMPUTATION - Computer Science - Informatica LM-18 \r\nDocente: PIPERNO ADOLFO",
@@ -65,8 +65,8 @@
             "14:00-15:00": "10627173 MODELS OF COMPUTATION - Computer Science - Informatica LM-18 \r\nDocente: PIPERNO ADOLFO",
             "15:00-16:00": "10627173 MODELS OF COMPUTATION - Computer Science - Informatica LM-18 \r\nDocente: PIPERNO ADOLFO",
             "16:00-17:00": "10627173 MODELS OF COMPUTATION - Computer Science - Informatica LM-18 \r\nDocente: PIPERNO ADOLFO",
-            "17:00-18:00": "Orientamento studenti liceo - Prof. Checco",
-            "18:00-19:00": "Orientamento studenti liceo - Prof. Checco",
+            "17:00-18:00": "",
+            "18:00-19:00": "",
             "19:00-19:30": ""
         },
         "friday": {
@@ -74,16 +74,16 @@
             "09:00-09:30": "10627472 QUANTUM COMPUTING - Computer Science - Informatica LM-18 \r\nDocente: ZULIANI PAOLO",
             "09:30-10:00": "10627472 QUANTUM COMPUTING - Computer Science - Informatica LM-18 \r\nDocente: ZULIANI PAOLO",
             "10:00-11:00": "10627472 QUANTUM COMPUTING - Computer Science - Informatica LM-18 \r\nDocente: ZULIANI PAOLO",
-            "11:00-11:30": "",
-            "11:30-12:00": "",
-            "12:00-13:00": "",
-            "13:00-13:30": "",
-            "13:30-14:00": "",
-            "14:00-15:00": "",
-            "15:00-16:00": "",
-            "16:00-17:00": "",
-            "17:00-18:00": "",
-            "18:00-19:00": "",
+            "11:00-11:30": "Seduta di laurea DI",
+            "11:30-12:00": "Seduta di laurea DI",
+            "12:00-13:00": "Seduta di laurea DI",
+            "13:00-13:30": "Seduta di laurea DI",
+            "13:30-14:00": "Seduta di laurea DI",
+            "14:00-15:00": "Seduta di laurea DI",
+            "15:00-16:00": "Seduta di laurea DI",
+            "16:00-17:00": "Seduta di laurea DI",
+            "17:00-18:00": "Seduta di laurea DI",
+            "18:00-19:00": "Seduta di laurea DI",
             "19:00-19:30": ""
         }
     }
