@@ -5,6 +5,14 @@ weight: 1
 
 # Appelli d'esame
 
+## Sessioni ordinarie (A.A. 2026/27)
+
+Di seguito i **calendari annuali degli appelli d'esame ordinari dell'A.A. 2026/27** per i corsi di laurea **triennali** del Dipartimento di Informatica:
+
+- [Informatica](https://docs.google.com/spreadsheets/d/1e-zxgJpZVKQPHD-v7UiGasBuXB1IaAZSuTq4twl141c/edit?usp=share_link)
+- [Applied Computer Science and Artificial Intelligence (ACSAI)](https://docs.google.com/spreadsheets/d/1n8RYarjpiG8G5srxoXD5P6BnQmhM1QghLsO1qSGY5-o/edit?usp=share_link)
+- [Informatica - erogato in modalità prevalentemente a distanza](https://docs.google.com/spreadsheets/d/1ISZOiiVvcO7FBmcaxRX0AvUvMJq8db2PXOkGVHa8ihA/edit?usp=share_link)
+
 ## Sessioni straordinarie
 
 ### 2ª sessione straordinaria (Ottobre/Novembre 2026)

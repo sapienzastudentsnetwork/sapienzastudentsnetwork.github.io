@@ -5,6 +5,13 @@ weight: 1
 
 # Exam dates
 
+## Ordinary examination sessions (A.Y. 2026/27)
+
+Below are the **annual ordinary exam dates calendars** for the **A.Y. 2026/27** for the **Master's** degree programmes of the Department of Computer Science:
+
+* [Computer Science](https://docs.google.com/spreadsheets/d/1zZiZEvyq7Yxdqz8f22TxzXgJKeep7KzV9e00xY9j8uA/edit?usp=share_link)
+* [Cybersecurity](https://docs.google.com/spreadsheets/d/e/2PACX-1vTHldIt49HDbxIKxQa1byy8OBAl6-wq8SlhdKChdOS-Qyrb6aSVUTN54a6SBeOyWLQKzQ_RxzCSv7I1/pubhtml)
+
 ## Extraordinary examination sessions
 
 ### 2nd Extraordinary Session (October/November 2026)
@@ -29,10 +36,3 @@ If you cannot register for an exam through Infostud, **after checking the issue 
 
 This information is required for the Educational Affairs Office to resolve the issue.
 {{% /hint %}}
-
-## Ordinary examination sessions (A.Y. 2025/26)
-
-Below are the **annual ordinary exam dates calendars** for the **A.Y. 2025/26** for the **Master's** degree programmes of the Department of Computer Science:
-
-* [Computer Science](https://docs.google.com/spreadsheets/d/e/2PACX-1vTjcAe0uLAtKeCzwjfyKBGdECQu4oGTM75hsgbsXgdVZOp9rFD6rTt-6_w-aC7AuFjwhdaaZjjhQ8O-/pubhtml?gid=1011991926&single=true)
-* [Cybersecurity](https://docs.google.com/spreadsheets/d/e/2PACX-1vRNStERU3HHasfA0g2U_GG-lbwWho9fZ6r-iN08FGbJZtqUmEdvBPL7nv7P-YiKMimmVLLcAwyoMkYh/pubhtml?gid=1867867947&single=true)

@@ -5,6 +5,13 @@ weight: 1
 
 # Exam dates
 
+## Ordinary examination sessions (A.Y. 2026/27)
+
+Below are the **annual ordinary exam dates calendars** for the **A.Y. 2026/27** for the **Bachelor's** degree programmes of the Department of Computer Science:
+
+* [Applied Computer Science and Artificial Intelligence (ACSAI)](https://docs.google.com/spreadsheets/d/1n8RYarjpiG8G5srxoXD5P6BnQmhM1QghLsO1qSGY5-o/edit?usp=share_link)
+* [Informatica](https://docs.google.com/spreadsheets/d/1e-zxgJpZVKQPHD-v7UiGasBuXB1IaAZSuTq4twl141c/edit?usp=share_link)
+
 ## Extraordinary examination sessions
 
 ### 2nd Extraordinary Session (October/November 2026)
@@ -30,10 +37,3 @@ If you cannot register for an exam through Infostud, **after checking the issue 
 
 This information is required for the Educational Affairs Office to resolve the issue.
 {{% /hint %}}
-
-## Ordinary examination sessions (A.Y. 2025/26)
-
-Below are the **annual ordinary exam dates calendars** for the **A.Y. 2025/26** for the **Bachelor's** degree programmes of the Department of Computer Science:
-
-* [Applied Computer Science and Artificial Intelligence (ACSAI)](https://docs.google.com/spreadsheets/d/e/2PACX-1vQ0MymT0Dk-10IszpLjAgN9Mc0NvcdypPHj6AsL-t6wpsIuO4gAQlkNQftuHpulosIwVAt_E9lq6E_W/pubhtml?gid=686762989&single=true)
-* [Informatica - erogato in modalità prevalentemente a distanza](https://docs.google.com/spreadsheets/d/e/2PACX-1vSWw4XCFWgEOOhIBdSwlsdkdB9UaUvgz37hn0NqODbTEv8nZk0EqovDQ1zBRU1LLYWYRRax025GVgL7/pubhtml?gid=12911017&single=true)
