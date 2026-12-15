@@ -413,18 +413,6 @@
             }
           }
         ],
-        "gioved\u00ec": [
-          {
-            "teachers": {
-              "d1f1cb20a781b6b1c42e90d4a26e16c10b9190124b5c4d36395bc1b5": "D'ELIA DANIELE CONO",
-              "18b7ab9238460e4989271457a4e48801b59a676855286a2a504ee673": "QUERZONI LEONARDO"
-            },
-            "timeslot": "14 - 17",
-            "classrooms": {
-              "8e92b19a-4c17-4a44-973e-5e1adbb804df": "Aula 201 (Edificio: RM112)"
-            }
-          }
-        ],
         "venerd\u00ec": [
           {
             "teachers": {
@@ -2012,7 +2000,7 @@
         "mercoled\u00ec": [
           {
             "teachers": {
-              "1a1ac86e28807c8465fd68d17a0b76adaa1bdfc769ab8836a774c2d9": "SAMORY MATTIA"
+              "25ad962a-b31b-4eec-96fd-4f0aedeab6e2": "MELONIO ALESSANDRA"
             },
             "timeslot": "11 - 14",
             "classrooms": {
@@ -2021,7 +2009,7 @@
           },
           {
             "teachers": {
-              "1a1ac86e28807c8465fd68d17a0b76adaa1bdfc769ab8836a774c2d9": "SAMORY MATTIA"
+              "25ad962a-b31b-4eec-96fd-4f0aedeab6e2": "MELONIO ALESSANDRA"
             },
             "timeslot": "16 - 19",
             "classrooms": {
@@ -2033,7 +2021,7 @@
         "gioved\u00ec": [
           {
             "teachers": {
-              "1a1ac86e28807c8465fd68d17a0b76adaa1bdfc769ab8836a774c2d9": "SAMORY MATTIA"
+              "25ad962a-b31b-4eec-96fd-4f0aedeab6e2": "MELONIO ALESSANDRA"
             },
             "timeslot": "11 - 13",
             "classrooms": {
