@@ -42,7 +42,7 @@ with open(event_path) as f:
 # Hard-coded conversion table: Full Name -> GitHub Username
 author_conversion_table = {
     "Lorenzo Antonelli": "Lorenzoantonelli",
-    "Simone Bianco": "Exyss",
+    "Simone Bianco": "simbianco",
     "Leonardo Biason": "ElBi21",
     "Ionut Cicio": "IonutCicio",
     "Matteo Collica": "matypist",

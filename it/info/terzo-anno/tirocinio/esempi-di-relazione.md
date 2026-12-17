@@ -14,7 +14,7 @@ Qui troverai una lista di **relazioni di tirocinio condivise da altri studenti**
 Se non l'hai già letta, consulta la guida di [introduzione al tirocinio](../introduzione-al-tirocinio). Per indicazioni su struttura, strumenti e stesura dell'elaborato, leggi anche la guida su [come scrivere la relazione](../scrivere-la-relazione).
 {{% /hint %}}
 
-{{< button href="https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/issues/new?assignees=Lorenzoantonelli%2CExyss&labels=Internship+Report&projects=&template=add-internship-report-it.yml&title=Aggiunta+relazione+di+tirocinio">}}Aggiungi la tua relazione alla lista{{< /button >}}
+{{< button href="https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/issues/new?assignees=Lorenzoantonelli%2Csimbianco&labels=Internship+Report&projects=&template=add-internship-report-it.yml&title=Aggiunta+relazione+di+tirocinio">}}Aggiungi la tua relazione alla lista{{< /button >}}
 
 <!-- Sort the table by Surname and keep the Topic short! -->
 
@@ -23,7 +23,7 @@ Se non l'hai già letta, consulta la guida di [introduzione al tirocinio](../int
 | SAPERE: A Sequential Recommender System for Suggesting Exams to Sapienza Students | Lorenzo Antonelli | Machine Learning | 🇮🇹 | [Link](https://drive.google.com/file/d/1zhCFEowzVNKl64JWuKO3e21FqMsbxy7K/view?usp=sharing) |
 | A Comparative Analysis of Algorithms for Identifying Cancer Driver Pathways | Alessio Bandiera | Bioinformatics | 🇬🇧 | [Link](https://raw.githubusercontent.com/aflaag/bsc-thesis/main/src/Thesis.pdf) |
 | Performance Evaluation of Software Architectures using Discrete Event Simulation | Ionut R. Barbalata | System Infrastructure | 🇬🇧 | [Link](https://drive.google.com/file/d/1RJaIevsn3ZXZYLknvlIxWKAZmtGHeJbk/view) |
-| Efficient Parity Decision Trees and Their Connections to Logical Proofs and Total Search Problems in NP | Simone Bianco | Computational Complexity | 🇬🇧 | [Link](https://raw.githubusercontent.com/exyss/bsc-thesis/main/src/Thesis.pdf) |
+| Efficient Parity Decision Trees and Their Connections to Logical Proofs and Total Search Problems in NP | Simone Bianco | Computational Complexity | 🇬🇧 | [Link](https://raw.githubusercontent.com/simbianco/bsc-thesis/main/src/Thesis.pdf) |
 | CereMath: a library of ML kernels for dataflow architectures | Leonardo Biason | High Performance Computing | 🇬🇧 | [Link](https://www.leonardobiason.com/attachments/thesis_bsc.pdf) |
 | Sintesi Scenario-Based di Barrier Certificate per la Verifica di Circuiti Quantistici | Marco Casu | Quantum Computing | 🇮🇹 | [Link](https://raw.githubusercontent.com/CasuFrost/bsc-thesis/refs/heads/main/src/Thesis.pdf) |
 | Achieving Max Flow in Strongly Polynomial Time for Sparse Networks: Beyond the Edmonds-Karp Algorithm | Armando Coppola | Graph Algorithms | 🇬🇧 | [Link](https://raw.githubusercontent.com/LavoroPulito/MaxFlow_Algorithms/main/src/Thesis.pdf) |

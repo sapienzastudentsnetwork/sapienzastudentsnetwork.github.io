@@ -20,7 +20,7 @@ Ogni utente può aggiungere in qualsiasi momento e autonomamente proprie risorse
 - [Sapienza Students Network](https://github.com/orgs/sapienzastudentsnetwork/repositories)
 - [Appunti CasuFrost _(Marco Casu)_](https://github.com/CasuFrost/University_notes)
 - [Appunti IonutCicio _(Ionut Cicio)_](https://ionutcicio.github.io/university/)
-- [Appunti Exyss _(Simone Bianco)_](https://github.com/Exyss/university-notes)
+- [Appunti simbianco _(Simone Bianco)_](https://github.com/simbianco/university-notes)
 - [Appunti aflaag _(Alessio Bandiera)_](https://github.com/aflaag-notes)
 - [Appunti Rurik-D _(Emanuele D'Agostino)_](https://github.com/Rurik-D/University-notes)
 - [Appunti SimLid _(Simone Lidonnici)_](https://github.com/SimoneLid/Notes-Informatica)

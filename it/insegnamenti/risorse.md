@@ -59,7 +59,7 @@ Puoi chiederne l'aggiunta a questo elenco contattandoci tramite il [bot Telegram
 #### Anno di immatricolazione 2021/22
 
 - [Alessio Bandiera (aflaag-notes)](https://github.com/aflaag-notes)
-- [Simone Bianco (Exyss)](https://github.com/Exyss/university-notes)
+- [Simone Bianco (simbianco)](https://github.com/simbianco/university-notes)
 
 ## Forum Esercizi e Soluzioni
 

@@ -2,7 +2,7 @@ name: "Add Internship Report - English"
 description: "Add an internship report to the 'internship' pages, English version"
 title: "Add Internship Report"  
 labels: Internship Report  
-assignees: Lorenzoantonelli,Exyss
+assignees: Lorenzoantonelli,simbianco
 body:
   - type: input
     id: author

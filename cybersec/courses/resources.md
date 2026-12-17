@@ -37,7 +37,7 @@ from which you can then create a pull request.
 
 ### Enrolment academic year 2024/25
 
-* [Simone Bianco (Exyss) [Computer Science]](https://github.com/Exyss/university-notes)
+* [Simone Bianco (simbianco) [Computer Science]](https://github.com/simbianco/university-notes)
 
 ## Exercise and Solution Forums
 

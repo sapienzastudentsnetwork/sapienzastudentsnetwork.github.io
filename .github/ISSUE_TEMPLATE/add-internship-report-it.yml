@@ -2,7 +2,7 @@ name: "Aggiunta relazione di tirocinio - Italian"
 description: "Aggiungi una relazione di tirocinio alle pagine 'tirocinio', versione Italiana"
 title: "Aggiunta relazione di tirocinio"  
 labels: Internship Report  
-assignees: Lorenzoantonelli,Exyss
+assignees: Lorenzoantonelli,simbianco
 body:
   - type: input
     id: author
