@@ -8,6 +8,16 @@ weight: 3
 
 In aggiunta alle lezioni frontali, la Sapienza offre anche svariate opportunità per ampliare le proprie conoscenze e competenze in maniera "non-standard".
 
+## Percorso di Eccellenza
+
+Un percorso di eccellenza è un percorso formativo integrativo rivolto agli studenti meritevoli dei corsi di laurea e laurea magistrale della Facoltà di Ingegneria dell'Informazione, Informatica e Statistica (I3S), con l'obiettivo di affiancare alle lezioni curriculari attività di ricerca e di integrazione culturale. Chi accede al percorso deve svolgere **tra le 100 e le 200 ore di attività ogni anno**.
+
+In generale, per partecipare alla selezione è richiesto di aver acquisito tutti i CFU del primo anno entro la scadenza prevista dal bando e di avere una media non inferiore a **27/30** (con possibili variazioni per alcuni corsi magistrali). Il numero di posti disponibili varia in base al corso di studio. La candidatura prevede la compilazione del modulo allegato al bando, a cui va unito l'elenco degli esami sostenuti scaricato da Infostud (senza marca da bollo), da inviare secondo le modalità indicate per il proprio corso. Le graduatorie di merito vengono pubblicate sul Portale Amministrazione Trasparente di Ateneo, sulla piattaforma Corsi di Laurea di Ateneo e sul sito della Facoltà.
+
+Alla conclusione del percorso, in caso di esito positivo, verrà certificata l'attività svolta e l'Università conferirà **un premio pari all’importo delle tasse versate nell’ultimo anno di corso (escluse tasse regionali e contributo unico)**.
+
+Per il bando dell'anno accademico corrente (con requisiti dettagliati, posti disponibili e scadenze), controlla con regolarità la [pagina "Frequentare" del Corso di Laurea in Informatica](https://corsidilaurea.uniroma1.it/it/course/33503), il sito della Facoltà I3S e il Portale Amministrazione Trasparente di Ateneo.
+
 ## Scuola Superiore di Studi Avanzati
 
 La Scuola Superiore di Studi Avanzati (SSAS) è un percorso formativo di alta formazione parallelo ai percorsi curriculari dei vari corsi di laurea. L'aspetto più interessante è la presenza dei tutor, figure con il ruolo di seguire gli studenti della SSAS per indirizzarli verso aree specifiche di studio e ricerca. L'ammissione alla SASS avviene attraverso una selezione sulla base esclusiva di meriti accademici. Gli studenti ammessi alla SSAS accedono ai corsi di laurea della Sapienza in maniera del tutto gratuita.
@@ -38,11 +48,3 @@ Sono inclusi:
 - Discussioni informali con ricercatori informatici dell'accademia, dell'industria avanzata (Google Research & IBM Research), dottorandi e fondatori di startup
 
 L'edizione di questo anno si è già svolta, ma ulteriori informazioni verranno pubblicate per l'edizione dell'anno prossimo quando disponibili.
-
-## Percorso di Eccellenza
-
-Un percorso di eccellenza è un percorso formativo integrativo per studenti meritevoli, con l'obiettivo di aggiungere alle lezioni curriculari altre attività riguardo la ricerca e l'integrazione culturale. Lo studente che ottiene l'accesso al percorso d'eccellenza deve svolgere **tra le 100 e 200 ore di attività ogni anno**. 
-
-Alla fine del percorso si ottiene un certificato di partecipazione e un rimborso delle tasse universitarie.
-
-Per il bando dell'anno accademico corrente, si controlli con regolarità la [pagina "Frequentare" del Corso di Laurea in Informatica](https://corsidilaurea.uniroma1.it/it/course/33503).

@@ -1,0 +1,12 @@
+{{- $degreeCode := .Get "degreeCode" -}}
+{{- $courseLinks := dict
+  "33502" `["Attendance" page of the ACSAI course](https://corsidilaurea.uniroma1.it/en/course/33502)`
+  "33508" `["Attendance" page of the Computer Science course](https://corsidilaurea.uniroma1.it/en/course/33508)`
+  "33516" `["Attendance" page of the Cybersecurity course](https://corsidilaurea.uniroma1.it/en/course/33516)`
+  "33519" `["Attendance" page of the Data Science course](https://corsidilaurea.uniroma1.it/en/course/33519)`
+-}}
+{{- $courseLink := index $courseLinks $degreeCode | default `[University's Degree Programme platform](https://corsidilaurea.uniroma1.it/en)` -}}
+{{- $content := "content/di/en/student-life/didactic-opportunities.md" | readFile | replaceRE "^---[\\s\\S]+?---" "" -}}
+{{- $content = replace $content "{{COURSE_LINK}}" $courseLink -}}
+{{- $content | markdownify | safeHTML -}}
+{{ partial "generateToc" . }}
