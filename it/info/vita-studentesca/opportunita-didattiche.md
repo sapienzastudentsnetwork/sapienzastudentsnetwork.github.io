@@ -10,7 +10,7 @@ In aggiunta alle lezioni frontali, la Sapienza offre anche svariate opportunità
 
 ## Percorso di Eccellenza
 
-Un percorso di eccellenza è un percorso formativo integrativo rivolto agli studenti meritevoli dei corsi di laurea e laurea magistrale della Facoltà di Ingegneria dell'Informazione, Informatica e Statistica (I3S), con l'obiettivo di affiancare alle lezioni curriculari attività di ricerca e di integrazione culturale. Chi accede al percorso deve svolgere **tra le 100 e le 200 ore di attività ogni anno**.
+Un percorso di eccellenza è un percorso formativo integrativo rivolto agli studenti meritevoli dei corsi di laurea e laurea magistrale della Facoltà di Ingegneria dell'Informazione, Informatica e Statistica (I3S), con l'obiettivo di affiancare alle lezioni curriculari attività di ricerca e di integrazione culturale. Chi accede al percorso deve svolgere **tra le 100 e le 200 ore di attività ogni anno** (che non danno luogo al riconoscimento di CFU aggiuntivi utili al conseguimento del titolo).
 
 In generale, per partecipare alla selezione è richiesto di aver acquisito tutti i CFU del primo anno entro la scadenza prevista dal bando e di avere una media non inferiore a **27/30** (con possibili variazioni per alcuni corsi magistrali). Il numero di posti disponibili varia in base al corso di studio. La candidatura prevede la compilazione del modulo allegato al bando, a cui va unito l'elenco degli esami sostenuti scaricato da Infostud (senza marca da bollo), da inviare secondo le modalità indicate per il proprio corso. Le graduatorie di merito vengono pubblicate sul Portale Amministrazione Trasparente di Ateneo, sulla piattaforma Corsi di Laurea di Ateneo e sul sito della Facoltà.
 
