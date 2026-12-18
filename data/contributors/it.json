@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T13:42:49Z",
-  "source_commit": "d2406e772e144e56e67b19ffabf68167ea27689f",
+  "generated_at": "2026-12-18T09:46:56Z",
+  "source_commit": "61840253c6d62a8f3dc97956790f4e1f83fdaea0",
   "contributors": [
     {
       "name": "matypist",
@@ -8,10 +8,10 @@
       "avatar": "https://avatars.githubusercontent.com/u/69389461?v=4",
       "initials": "M",
       "unresolved": false,
-      "commits": 273,
-      "additions": 5038,
-      "deletions": 4004,
-      "effective_lines": 9042,
+      "commits": 276,
+      "additions": 5056,
+      "deletions": 4018,
+      "effective_lines": 9074,
       "score": 100.0,
       "rank": 1
     },
@@ -38,7 +38,7 @@
       "additions": 341,
       "deletions": 152,
       "effective_lines": 493,
-      "score": 59.7,
+      "score": 59.6,
       "rank": 3
     },
     {
@@ -51,7 +51,7 @@
       "additions": 512,
       "deletions": 15,
       "effective_lines": 527,
-      "score": 54.1,
+      "score": 54.0,
       "rank": 4
     },
     {
@@ -64,7 +64,7 @@
       "additions": 217,
       "deletions": 32,
       "effective_lines": 249,
-      "score": 54.1,
+      "score": 54.0,
       "rank": 5
     },
     {
@@ -77,7 +77,7 @@
       "additions": 166,
       "deletions": 32,
       "effective_lines": 198,
-      "score": 52.0,
+      "score": 51.9,
       "rank": 6
     },
     {
@@ -90,7 +90,7 @@
       "additions": 276,
       "deletions": 20,
       "effective_lines": 296,
-      "score": 50.3,
+      "score": 50.2,
       "rank": 7
     },
     {
@@ -142,7 +142,7 @@
       "additions": 44,
       "deletions": 1,
       "effective_lines": 45,
-      "score": 30.2,
+      "score": 30.1,
       "rank": 11
     },
     {
