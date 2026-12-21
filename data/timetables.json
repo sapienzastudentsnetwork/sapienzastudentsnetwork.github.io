@@ -678,7 +678,9 @@
       "0": {
         "luned\u00ec": [
           {
-            "teachers": {},
+            "teachers": {
+              "b2235671-e339-4de6-b188-8041c748cc73": "Prenkaj Bardh"
+            },
             "timeslot": "8 - 10",
             "classrooms": {
               "3247d3bb-417e-4bba-8e7e-829bbb3863de": "Aula 1 (Edificio: RM018)"
@@ -687,7 +689,9 @@
         ],
         "venerd\u00ec": [
           {
-            "teachers": {},
+            "teachers": {
+              "b2235671-e339-4de6-b188-8041c748cc73": "Prenkaj Bardh"
+            },
             "timeslot": "8 - 11",
             "classrooms": {
               "3247d3bb-417e-4bba-8e7e-829bbb3863de": "Aula 1 (Edificio: RM018)"
