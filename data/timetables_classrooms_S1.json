@@ -1,5 +1,5 @@
 {
-    "date_range": "Monday 21 December 2026 - Friday 25 December 2026",
+    "date_range": "Monday 28 December 2026 - Friday 01 January 2027",
     "timetables": {
         "monday": {
             "08:00-09:00": "",
@@ -8,8 +8,8 @@
             "11:00-12:00": "",
             "12:00-13:00": "",
             "13:00-14:00": "",
-            "14:00-15:00": "tutoraggio Analisi matematica modulo 1",
-            "15:00-16:00": "tutoraggio Analisi matematica modulo 1",
+            "14:00-15:00": "",
+            "15:00-16:00": "",
             "16:00-17:00": "",
             "17:00-18:00": "",
             "18:00-19:00": "",
