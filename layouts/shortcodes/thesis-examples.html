@@ -1,0 +1,112 @@
+{{- $lang := .Get "lang" | default "en" -}}
+{{- $level := .Get "level" | default "bsc" -}}
+{{- $degreeLabels := dict
+  "informatica" "Informatica"
+  "acsai" "ACSAI"
+  "compsci" "Computer Science"
+  "cybersec" "Cybersecurity"
+  "datasci" "Data Science"
+-}}
+{{- $langFlags := dict
+  "it" "🇮🇹"
+  "en" "🇬🇧"
+-}}
+{{- $allItems := site.Data.theses | default (slice) -}}
+{{- $items := sort (where $allItems "level" $level) "surname" "asc" -}}
+
+{{- if eq $lang "it" -}}
+<p>Qui troverai una lista condivisa di <strong>relazioni di tirocinio</strong> pubblicate da studenti e studentesse dei corsi di laurea triennale del Dipartimento di Informatica (<strong>Informatica</strong> e <strong>ACSAI</strong>), che hanno già concluso la propria esperienza formativa in diverse realtà accademiche e aziendali. Questi documenti offrono un valido punto di riferimento per comprendere come organizzare i contenuti, quali sezioni includere e quali aspetti del tirocinio evidenziare, rispettando gli standard accademici.</p>
+
+<blockquote class="book-hint tip">
+  <i class="fa-solid fa-lightbulb" style="color: #238636;"></i> <strong>Prima di leggere gli esempi</strong><br><br>
+  Se non l'hai già letta, consulta la guida di <a href="../introduzione-al-tirocinio/">introduzione al tirocinio</a>. Per indicazioni su struttura, strumenti e stesura dell'elaborato, leggi anche la guida su <a href="../scrivere-la-relazione/">come scrivere la relazione</a>.
+</blockquote>
+
+<p><a class="book-btn" href="https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/issues/new?assignees=Lorenzoantonelli%2Csimbianco&amp;labels=Internship+Report&amp;projects=&amp;template=add-internship-report-it.yml&amp;title=Aggiunta+relazione+di+tirocinio" rel="noopener noreferrer" target="_blank">Aggiungi la tua relazione alla lista</a></p>
+
+{{- if gt (len $items) 0 }}
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center;">Titolo</th>
+      <th style="text-align: center;">Autore</th>
+      <th style="text-align: center;">Corso</th>
+      <th style="text-align: center;">Topic</th>
+      <th style="text-align: center;">Lingua</th>
+      <th style="text-align: center;">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{- range $items }}
+    <tr>
+      <td style="text-align: center;">{{ .title }}</td>
+      <td style="text-align: center;">{{ .author }}</td>
+      <td style="text-align: center;">{{ index $degreeLabels .degree | default .degree }}</td>
+      <td style="text-align: center;">{{ .topic }}</td>
+      <td style="text-align: center;">{{ index $langFlags .language | default .language }}</td>
+      <td style="text-align: center;"><a href="{{ .link }}" rel="noopener noreferrer" target="_blank">Link</a></td>
+    </tr>
+    {{- end }}
+  </tbody>
+</table>
+{{- else }}
+<blockquote class="book-hint info">
+  <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> Al momento non ci sono ancora elaborati caricati per questo livello. Usa il pulsante qui sopra per contribuire!
+</blockquote>
+{{- end -}}
+
+{{- else -}}
+
+{{- if eq $level "msc" -}}
+<p>Here you will find a shared list of <strong>Master's theses</strong> submitted by graduates of the Department of Computer Science Master's programmes (<strong>Computer Science</strong> and <strong>Cybersecurity</strong>). These documents provide a useful reference for structuring a Master's thesis, organizing chapters and presenting research or applied results in English according to academic standards.</p>
+
+<blockquote class="book-hint tip">
+  <i class="fa-solid fa-lightbulb" style="color: #238636;"></i> <strong>Before reading the examples</strong><br><br>
+  If you have not already read it, consult the <a href="../introduction-to-thesis/">introduction to the Master's thesis</a>. For guidance on structure, LaTeX templates and the writing process, also read <a href="../writing-the-thesis/">how to write the thesis</a>.
+</blockquote>
+
+<p><a class="book-btn" href="https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/issues/new?assignees=Lorenzoantonelli%2Csimbianco&amp;labels=Internship+Report&amp;projects=&amp;template=add-internship-report-en.yml&amp;title=Add+Thesis+%2F+Internship+Report" rel="noopener noreferrer" target="_blank">Add your thesis to the list</a></p>
+{{- else -}}
+<p>Here you will find a shared list of <strong>internship reports</strong> submitted by students of the Department of Computer Science Bachelor's programmes (<strong>Informatica</strong> and <strong>ACSAI</strong>) who have already completed their training experience in academic and corporate environments. These documents offer a useful reference to understand how to organize content, which sections to include, and which aspects of the internship to highlight while respecting academic standards.</p>
+
+<blockquote class="book-hint tip">
+  <i class="fa-solid fa-lightbulb" style="color: #238636;"></i> <strong>Before reading the examples</strong><br><br>
+  If you have not already read it, consult the <a href="../introduction-to-internships/">introduction to internships</a>. For guidance on the report's structure, tools and writing process, also read <a href="../writing-the-report/">how to write the internship report</a>.
+</blockquote>
+
+<p><a class="book-btn" href="https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/issues/new?assignees=Lorenzoantonelli%2Csimbianco&amp;labels=Internship+Report&amp;projects=&amp;template=add-internship-report-en.yml&amp;title=Add+Thesis+%2F+Internship+Report" rel="noopener noreferrer" target="_blank">Add your report to the list</a></p>
+{{- end -}}
+
+{{- if gt (len $items) 0 }}
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center;">Title</th>
+      <th style="text-align: center;">Author</th>
+      <th style="text-align: center;">Degree</th>
+      <th style="text-align: center;">Topic</th>
+      <th style="text-align: center;">Language</th>
+      <th style="text-align: center;">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{- range $items }}
+    <tr>
+      <td style="text-align: center;">{{ .title }}</td>
+      <td style="text-align: center;">{{ .author }}</td>
+      <td style="text-align: center;">{{ index $degreeLabels .degree | default .degree }}</td>
+      <td style="text-align: center;">{{ .topic }}</td>
+      <td style="text-align: center;">{{ index $langFlags .language | default .language }}</td>
+      <td style="text-align: center;"><a href="{{ .link }}" rel="noopener noreferrer" target="_blank">Link</a></td>
+    </tr>
+    {{- end }}
+  </tbody>
+</table>
+{{- else }}
+<blockquote class="book-hint info">
+  <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>No Master's theses have been submitted yet</strong><br><br>
+  If you have graduated from Computer Science or Cybersecurity (or another Department Master's programme) and would like to help future students, click the button above to submit your thesis! In the meantime, for LaTeX and formatting inspiration you can also browse the Department's <a href="/acsai/info/internship/report-examples/">Bachelor's internship report examples</a>.
+</blockquote>
+{{- end -}}
+
+{{- end -}}

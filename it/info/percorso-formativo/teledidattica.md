@@ -1,14 +1,14 @@
 ---
-title: "Informatica - in presenza"
-weight: 2
-aliases: ["/info/terzo-anno/percorso-formativo/percorso-formativo"]
+title: "Informatica - teledidattica"
+weight: 3
+aliases: ["/info/terzo-anno/percorso-formativo/percorso-formativo-tele", "/it/info/terzo-anno/percorso-formativo/teledidattica", "/it/info/terzo-anno/percorso-formativo/percorso-formativo-tele"]
 ---
 
 <div class="responsive-tables" hidden></div>
 
-# Percorso Formativo
+# Percorso Formativo - CdL a distanza
 
-Le studentesse e gli studenti, una volta raggiunto il Terzo Anno, devono presentare un percorso formativo (noto anche come "piano di studio" o "piano di completamento") che includa le proprie scelte per gli insegnamenti opzionali, evidenziando così la direzione in cui intendono approfondire la propria preparazione.
+Le studentesse e gli studenti **iscritti al primo anno** del Corso di Laurea in **Informatica - erogato in modalità prevalentemente a distanza** devono presentare un percorso formativo (noto anche come "piano di studio" o "piano di completamento") che includa le proprie scelte per gli insegnamenti opzionali, evidenziando così la direzione in cui intendono approfondire la propria preparazione.
 
 {{% hint warning %}}
 <i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i> **Attenzione**
@@ -19,36 +19,19 @@ Gli insegnamenti opzionali potranno infatti essere prenotati e verbalizzati solt
 ## Come funziona il percorso formativo
 
 ### Quanti insegnamenti scegliere
+**Con il nuovo ordinamento (immatricolati dall'A.A. 2025/26 in poi)**, al Primo Anno è prevista la scelta di un insegnamento all'interno del Gruppo opzionale "Inglese", tra le seguenti alternative:
+ 
+- AAF2512 – Inglese ESP Livello B1
+- AAF1902 – Lingua Inglese Livello B2
 
-{{% tabs "ordinamento-presenza-cfu" %}}
-{{% tab "🕰️ Vecchio Ordinamento" %}}
-
-<b>Per gli immatricolati prima dell'A.A. 2025/26</b>, valgono le seguenti regole.
-
-Ogni studente deve acquisire **30 CFU** tramite **insegnamenti opzionali**.
+Durante il Terzo Anno, ogni studente deve acquisire **30 CFU** tramite **insegnamenti opzionali**.
 - La scelta può avvenire con qualsiasi combinazione che porti al totale di 30 CFU: ad esempio 5 insegnamenti da 6 CFU, oppure 3 insegnamenti da 6 CFU e 1 da 12 CFU, ecc.
 
-Di questi 30 CFU, fino a **12 CFU** possono provenire da insegnamenti esterni al Manifesto del Corso di Laurea in Informatica, anche appartenenti ad altre facoltà, secondo le modalità descritte nella [sezione apposita di questa pagina](#come-scegliere-gli-insegnamenti-esterni).
-
-{{% /tab %}}
-{{% tab "✨ Nuovo Ordinamento" %}}
-
-**Per gli immatricolati dall'A.A. 2025/26**, valgono le seguenti regole.
-
-Al Terzo Anno ogni studente deve acquisire complessivamente **30 CFU** tramite insegnamenti opzionali, così distribuiti:
-
-- **12 CFU** scegliendo almeno due insegnamenti dal **Gruppo opzionale**;
-- **6 CFU** scegliendo un insegnamento dal gruppo **Intelligenza Artificiale e Machine Learning**;
-- **12 CFU a scelta dello studente**, utilizzabili per insegnamenti interni oppure per insegnamenti esterni coerenti con il percorso formativo.
-
-Gli insegnamenti disponibili nei due gruppi sono riportati nella [sezione dedicata](#insegnamenti-a-scelta-interni).
-
-{{% /tab %}}
-{{% /tabs %}}
+Di questi 30 CFU, fino a **12 CFU** possono provenire da insegnamenti esterni al Manifesto del Corso di Laurea in Informatica - erogato in modalità prevalentemente a distanza, anche appartenenti ad altre facoltà, secondo le modalità descritte nella [sezione apposita di questa pagina](#come-scegliere-gli-insegnamenti-esterni).
 
 ### Quando presentare il proprio percorso formativo
 
-Gli studenti, **una volta raggiunto il Terzo Anno**, possono presentare o chiedere di rinnovare il loro percorso formativo **una sola volta per ogni anno accademico**.
+Gli studenti possono presentare o chiedere di rinnovare il loro percorso formativo **una sola volta per ogni anno accademico**.
 
 Il percorso formativo può essere presentato dal **1 Ottobre di ogni anno fino al successivo 30 Settembre**.
 
@@ -73,9 +56,7 @@ La presentazione di un percorso formativo avviene online, tramite il sistema Inf
 
 - Non è necessario presentare un nuovo percorso se non si vogliono apportare modifiche.
 
-**Per gli studenti del vecchio ordinamento**, qualora lo studente scelga uno dei due curriculum previsti e tra gli "Insegnamenti a scelta dello studente" indichi due insegnamenti inclusi nel Manifesto del Corso di Laurea in Informatica, otterrà l'approvazione automatica del percorso formativo. Lo studente riconosce tale situazione dal messaggio di validazione, che diviene il seguente: "Il percorso formativo proposto è corretto e può essere approvato automaticamente."
-
-In tutti gli altri casi, gli studenti dovranno attendere la verifica del loro percorso formativo da parte del [docente incaricato della validazione](#docente-di-riferimento); verifica che avverrà entro alcune settimane.
+Gli studenti dovranno attendere la verifica del loro percorso formativo da parte del [docente incaricato della validazione](#docente-di-riferimento); verifica che avverrà entro alcune settimane.
 
 ### Come scegliere gli insegnamenti esterni
 
@@ -116,118 +97,92 @@ Il docente di riferimento nella Commissione competente per la laurea triennale �
 
 ## Insegnamenti
 
-### Insegnamenti obbligatori
+### Primo Anno - Insegnamenti di completamento
 
-| Insegnamento                        |  Codice   | CFU |
-|-------------------------------------|:---------:|:---:|
-| Automi, Calcolabilità e Complessità | `1041727` |  6  |
-| Ingegneria del Software             | `1022301` |  6  |
+Con l'introduzione del **nuovo ordinamento (A.A. 2025/26)**, per completare i 6 CFU di Inglese e approfondire la conoscenza della lingua, al Primo Anno è necessario scegliere uno tra i due corsi:
 
-### Insegnamenti a scelta interni
+| Nome                      |   Codice   | CFU |
+|---------------------------|:----------:|:---:|
+| Inglese ESP Livello B1    | `AAF2512 ` |  3  |
+| Lingua Inglese Livello B2 | `AAF1902 ` |  3  |
 
-{{% tabs "ordinamento-presenza-insegnamenti" %}}
-{{% tab "🕰️ Vecchio Ordinamento" %}}
+### Terzo Anno - Insegnamenti obbligatori
+
+| Nome                                |   Codice   | CFU |
+|-------------------------------------|:----------:|:---:|
+| Automi, Calcolabilità e Complessità | `10627559`  |  6  |
+| Ingegneria Del Software             | `10628857` |  6  |
+
+### Terzo Anno - Insegnamenti a scelta interni
 
 #### Legenda curriculum
-
-<b>Per gli immatricolati prima dell'A.A. 2025/26</b>, i due curriculum (**metodologico** e **tecnologico**) prevedono dei gruppi di insegnamenti interni al Corso di Laurea in Informatica e un requisito minimo di CFU che devono essere scelti da ciascun gruppo, in base al curriculum scelto.
-
-**Metodologico** • nome gruppo (abbr.) - requisito minimo di CFU:
-- Metodologici caratterizzanti (**mc**) - 12 CFU
-- Metodologici affini (**ma**) - 6 CFU
-
-**Tecnologico** • nome gruppo (abbr.) - requisito minimo di CFU:
-- Metodologici di completamento (**tmc**) - 6 CFU
-    - _**N.B.:** comprende gli stessi insegnamenti del gruppo **mc**_
-- Tecnologici affini (**ta**) - 6 CFU
-- Tecnologici di completamento (**tc**) - 6 CFU
-
-{{% hint warning %}}
-<i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i> **Attenzione**
-
-Le abbreviazioni **mc**, **ma**, **tmc**, **ta** e **tc** sono state adottate in questa guida per gli esempi e le tabelle con gli insegnamenti che seguiranno, ma non esistono ufficialmente. Si consiglia quindi di indicare i nomi dei gruppi per esteso nel caso in cui si vogliano citare singoli gruppi in una mail al [docente di riferimento](#docente-di-riferimento).
-{{% /hint %}}
-
-{{% hint tip %}}
-<i class="fa-solid fa-lightbulb" style="color: #238636;"></i> **Esempio**
-
-Scegliendo i tre seguenti insegnamenti:
-- Programmazione di Sistemi Embedded e Multicore, come **tmc**
-- Organizzazione e Gestione per lo Start-Up Aziendale, come **ta**
-- Programmazione per il Web, come **tc**
-
-Si soddisfano i requisiti del curriculum **tecnologico** e si possono utilizzare liberamente i restanti **12 CFU** per altri insegnamenti a scelta, interni o [esterni](#come-scegliere-gli-insegnamenti-esterni) al Manifesto del Corso di Laurea in Informatica.
-{{% /hint %}}
 
 {{% hint info %}}
 <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> **Percorso Formativo Individuale**
 
-Se nemmeno le possibilità offerte dal rispetto dei requisiti di un curriculum e dal libero utilizzo dei 12 CFU a scelta dovessero risultare soddisfacenti, è possibile proporre un Percorso Formativo Individuale.
+Se le possibilità offerte dal libero utilizzo dei 12 CFU a scelta dovessero risultare soddisfacenti, è possibile proporre un Percorso Formativo Individuale.
 
 Questo tipo di percorso formativo non rispetta i vincoli di nessuno dei due curriculum previsti, ma **deve comunque includere almeno 18 CFU di insegnamenti interni** al Manifesto del Corso di Laurea in Informatica.
 
 Un simile percorso formativo **sarà sottoposto alla valutazione del Consiglio di Area Didattica (CAD) di Informatica prima di un'eventuale approvazione** (non garantita).
 {{% /hint %}}
 
-#### Primo Semestre
+Per quanto riguarda i corsi opzionali interni, la loro divisione e scelta cambia tra il **vecchio ordinamento** *(immatricolati fino all'A.A. 2024/25)* e il **nuovo ordinamento** *(immatricolati dall'A.A. 2025/26 in poi)*:
 
-| Nome                                           | Curriculum[^](#legenda-curriculum) |                    Chat                    | Codice     |
-|------------------------------------------------|-------------|:------------------------------------------:|------------|
-| Data Science e Diritto                         | ma, ta      | [Telegram](https://t.me/+bHU0Mc28yjBhZWM0) | `10606972` |
-| Fisica                                         | ma          | [Telegram](https://t.me/+-ZO2tsF0w8YyNDE8) | `97597`    |
-| Interazione Uomo Macchina                      | ta, tc      | [Telegram](https://t.me/+HPJydQNfbJRmM2Y8) | `1022263`  |
-| Linguaggi di Programmazione                    | mc, ma, tmc | [Telegram](https://t.me/+YNWScBhdFWE1NWNk) | `1022264`  |
-| Programmazione di Sistemi Embedded e Multicore | mc, ma, tmc | [Telegram](https://t.me/+vrv-7-gEDINhMzZk) | `10593235` |
-| Programmazione per il Web                      | ta, tc      | [Telegram](https://t.me/+TopZxkqZSSo2MzQ0) | `1022267`  |
+{{% tabs "ordinamento-teledidattica-insegnamenti" %}}
+{{% tab "🕰️ Vecchio Ordinamento" %}}
 
-#### Secondo Semestre
+<b>Per gli immatricolati prima dell'A.A. 2025/26</b>, è necessario ottenere **12 CFU** dal primo gruppo **"Insegnamenti caratterizzanti di completamento"** e **6 CFU** dal secondo gruppo **"Insegnamenti affini di completamento"**, elencati di seguito.
 
-| Nome                                                | Curriculum[^](#legenda-curriculum) |                    Chat                    | Codice     |
-|-----------------------------------------------------|-------------|:------------------------------------------:|------------|
-| Biologia Computazionale                             | ta, tc      | [Telegram](https://t.me/+cBediJPv7GxmZTc8) | `1031337`  |
-| Intelligenza Artificiale                            | mc, ma, tmc | [Telegram](https://t.me/+qSkWuJbIauY2ODI0) | `1022262`  |
-| Linguaggi e Compilatori                             | ta, tc      | [Telegram](https://t.me/+EOvDZsXSLI0zZGRk) | `1041761`  |
-| Matematica Discreta                                 | ma          | [Telegram](https://t.me/+x5k6q2yrsztlOWVk) | `1021828`  |
-| Modelli e Ottimizzazione                            | mc, ma, tmc | [Telegram](https://t.me/+TyMj4NBvh8pVeId9) | `1022265`  |
-| Organizzazione e Gestione per lo Start-Up Aziendale | ta          | [Telegram](https://t.me/+TW9IFCi061Q0Nzk8) | `10596283` |
-| Sicurezza                                           | mc, ma, tmc | [Telegram](https://t.me/+WfOOX_dUtBJkZmVk) | `1022268`  |
-| Tecniche di Programmazione Funzionale e Imperativa  | mc, ma, tmc | [Telegram](https://t.me/+X7XCdT3tfA83OTVk) | `10589652` |
-| Verifica e Validazione di Sistemi Intelligenti      | ta, tc      | [Telegram](https://t.me/+D1TVbwQqf8kxZjRk) | `10600494` |
+#### Gruppo: Insegnamenti caratterizzanti di completamento
 
-<!--| Machine Learning | 1047635 | mc, tmc | Chat |-->
+| Nome                                           | Semestre |                    Chat                    | Codice     |
+|------------------------------------------------|----------|:------------------------------------------:|------------|
+| Interazione Uomo Macchina                      | 1°       | [Telegram](https://t.me/+HPJydQNfbJRmM2Y8) | `1022263`  |
+| Programmazione per il Web                      | 2°       | [Telegram](https://t.me/+TopZxkqZSSo2MzQ0) | `1022267`  |
+| Gamification e Game Design                     | 2°       | [Telegram](https://t.me/+TDCwJongMEJfC_6V) | `1047674`  |
+| Sicurezza                                      | 2°       | [Telegram](https://t.me/+VOfFTJId_33Juoly) | `1022268`  |
+| Verifica e Validazione di Sistemi Intelligenti | 2°       | [Telegram](https://t.me/+D1TVbwQqf8kxZjRk) | `10600494` |
+| Intelligenza Artificiale                       | 2°       | [Telegram](https://t.me/+qSkWuJbIauY2ODI0) | `1022262`  |
+
+#### Gruppo: Insegnamenti affini di completamento
+
+| Nome                                                 | Semestre |                    Chat                    | Codice     |
+|------------------------------------------------------|----------|:------------------------------------------:|------------|
+| Interazione Uomo Macchina                            | 1°       | [Telegram](https://t.me/+HPJydQNfbJRmM2Y8) | `1022263`  |
+| Organizzazione e Gestione per lo Start-Up Aziendale* | 1°       | [Telegram](https://t.me/+TW9IFCi061Q0Nzk8) | `10596283` |
+| Gamification e Game Design                           | 2°       | [Telegram](https://t.me/+TDCwJongMEJfC_6V) | `1047674`  |
+| Programmazione per il Web                            | 2°       | [Telegram](https://t.me/+TopZxkqZSSo2MzQ0) | `1022267`  |
+| Sicurezza                                            | 2°       | [Telegram](https://t.me/+VOfFTJId_33Juoly) | `1022268`  |
+| Verifica e Validazione di Sistemi Intelligenti       | 2°       | [Telegram](https://t.me/+D1TVbwQqf8kxZjRk) | `10600494` |
+| Intelligenza Artificiale                             | 2°       | [Telegram](https://t.me/+qSkWuJbIauY2ODI0) | `1022262`  |
 
 {{% /tab %}}
 {{% tab "✨ Nuovo Ordinamento" %}}
 
-<b>Per gli immatricolati dall’A.A. 2025/26</b>, gli insegnamenti interni sono organizzati nei due gruppi seguenti.
+<b>Per gli immatricolati dall’A.A. 2025/26</b>, è necessario ottenere **12 CFU** dal primo gruppo **"Insegnamenti affini di completamento"** e **6 CFU** dal secondo gruppo **"Ambiti specialistici"**, elencati di seguito.
 
-#### Gruppo opzionale: almeno 12 CFU
+#### Gruppo: Insegnamenti affini di completamento
 
-Lo studente deve acquisire **almeno 12 CFU** fra i seguenti esami.
+| Nome                                                | Semestre |                    Chat                    | Codice     |
+|-----------------------------------------------------|----------|:------------------------------------------:|------------|
+| Interazione Uomo Macchina                           | 1°       | [Telegram](https://t.me/+HPJydQNfbJRmM2Y8) | `10629196` |
+| Organizzazione e Gestione per lo Start-Up Aziendale | 1°       | [Telegram](https://t.me/+TW9IFCi061Q0Nzk8) | `10628426` |
+| Gamification e Game Design                          | 2°       | [Telegram](https://t.me/+TDCwJongMEJfC_6V) | `10628604` |
+| Programmazione per il Web                           | 2°       | [Telegram](https://t.me/+TopZxkqZSSo2MzQ0) | `10626676` |
+| Verifica e Validazione di Sistemi Intelligenti      | 2°       | [Telegram](https://t.me/+D1TVbwQqf8kxZjRk) | `10627536` |
+| Sicurezza Informatica                               | 2°       | [Telegram](https://t.me/+VOfFTJId_33Juoly) | `10628081` |
+| Intelligenza Artificiale                            | 2°       | [Telegram](https://t.me/+qSkWuJbIauY2ODI0) | `10626438` |
 
-| Nome                                                | Semestre |                    Chat                    | Chat | Codice     |
-|-----------------------------------------------------|:--------:|:------------------------------------------:|:----:|------------|
-| Fisica                                              |    1°    | [Telegram](https://t.me/+-ZO2tsF0w8YyNDE8) |  6   | `10632141` |
-| Interazione Uomo Macchina                           |    1°    | [Telegram](https://t.me/+HPJydQNfbJRmM2Y8) |  6   | `10629196` |
-| Programming Languages                               |    1°    | [Telegram](https://t.me/+YNWScBhdFWE1NWNk) |  6   | `10629077` |
-| Organizzazione e Gestione per lo Start-Up Aziendale |    1°    | [Telegram](https://t.me/+TW9IFCi061Q0Nzk8) |  6   | `10628426` |
-| Multicore Programming                               |    1°    | [Telegram](https://t.me/+vrv-7-gEDINhMzZk) |  6   | `10627309` |
-| Programmazione per il Web                           |    1°    | [Telegram](https://t.me/+TopZxkqZSSo2MzQ0) |  6   | `10626676` |
-| Sicurezza Informatica                               |    2°    | [Telegram](https://t.me/+WfOOX_dUtBJkZmVk) |  6   | `10628081` |
-| Linguaggi e Compilatori                             |    2°    | [Telegram](https://t.me/+EOvDZsXSLI0zZGRk) |  6   | `10627161` |
-| Intelligent System Design Methods                   |    2°    | [Telegram](https://t.me/+D1TVbwQqf8kxZjRk) |  6   | `10629945` |
-| Functional Programming                              |    2°    | [Telegram](https://t.me/+X7XCdT3tfA83OTVk) |  6   | `10629208` |
-| Optimization                                        |    2°    | [Telegram](https://t.me/+TyMj4NBvh8pVeId9) |  6   | `10627914` |
+#### Gruppo: Ambiti specialistici
 
-#### Intelligenza Artificiale e Machine Learning: almeno 6 CFU
+| Nome                      | Semestre |                    Chat                    | Codice     |
+|---------------------------|----------|:------------------------------------------:|------------|
+| Interazione Uomo Macchina | 1°       | [Telegram](https://t.me/+HPJydQNfbJRmM2Y8) | `10629196`  |
+| Intelligenza Artificiale  | 2°       | [Telegram](https://t.me/+qSkWuJbIauY2ODI0) | `10626438`  |
+| Sicurezza Informatica     | 2°       | [Telegram](https://t.me/+VOfFTJId_33Juoly) | `10628081` |
 
-Lo studente deve acquisire **almeno 6 CFU** fra i seguenti esami.
-
-| Nome                     | Semestre |                    Chat                    | Chat | Codice     |
-|--------------------------|:--------:|:------------------------------------------:|:----:|------------|
-| Machine Learning         |    2°    |                                            |  6   | `10629404` |
-| Intelligenza Artificiale |    2°    | [Telegram](https://t.me/+qSkWuJbIauY2ODI0) |  6   | `10626438` |
-
+<!--| Machine Learning | 1047635 | mc, tmc | Chat |-->
 {{% /tab %}}
 {{% /tabs %}}
 
@@ -276,26 +231,24 @@ Segue una lista di alcuni insegnamenti che sono stati verbalizzati a studenti di
 | SYSTEMS AND NETWORKING                        | [ACSAI](https://corsidilaurea.uniroma1.it/en/course/33502)                         | 12  | [Telegram](https://t.me/appliedCS_AI)                | `10595616` |
 | TEORIA DEI SEGNALI                            | [Ing. dell'Inf. (Latina)](https://corsidilaurea.uniroma1.it/it/course/33498)       | 3   | -                                                    | `1041892`  |
 
-<!--| GAMIFICATION E GAME DESIGN                    | `1047674`  | [Inf. in Teledidattica](https://corsidilaurea.uniroma1.it/it/corso/2024/29400/programmazione)                  | 6   | [Telegram](https://t.me/+CnCSKOzEdU05ODE0)           |-->
-
 <span id="configuratore-percorso-formativo"></span>
 
 ## Crea il tuo percorso formativo
 
 Il configuratore seguente aiuta a verificare i vincoli quantitativi del percorso. **Non sostituisce la valutazione della Commissione**, soprattutto per gli insegnamenti esterni.
 
-{{< percorso-formativo-tool mode="presenza" >}}
+{{< percorso-formativo-tool mode="teledidattica" >}}
 
 ## FAQ
 
 <details>
     <summary>Posso scegliere tutti insegnamenti interni?</summary>
-    <b>Sì</b>, volendo puoi scegliere solo insegnamenti interni al Corso di Laurea in Informatica (29923 / 33503). Tuttavia, hai anche la possibilità di includere fino a 12 CFU di insegnamenti da altri Corsi di Laurea e facoltà, se lo desideri. Non è obbligatorio fare questa scelta, ma è un'opzione disponibile.
+    <b>Sì</b>, volendo puoi scegliere solo insegnamenti interni al Corso di Laurea in Informatica (29400 / 33504). Tuttavia, hai anche la possibilità di includere fino a 12 CFU di insegnamenti da altri Corsi di Laurea e facoltà, se lo desideri. Non è obbligatorio fare questa scelta, ma è un'opzione disponibile.
 </details>
 
 <details>
     <summary>Posso scegliere tutti insegnamenti erogati al Primo Semestre?</summary>
-    <b>Sì</b>, se hai scelto due insegnamenti con orari delle lezioni che si sovrappongono, e intendi frequentare, dovrai riuscire a organizzarti in qualche modo, ma non ci sono problemi per quanto riguarda gli esami. La scelta degli insegnamenti è libera, puoi scegliere tutti insegnamenti erogati al Primo Semestre oppure tutti insegnamenti erogati al Secondo Semestre.
+    <b>Sì</b>, se, nella scelta dei corsi esterni, in due insegnamenti gli orari delle lezioni si sovrappongono, e intendi frequentare, dovrai riuscire a organizzarti in qualche modo, ma non ci sono problemi per quanto riguarda gli esami. La scelta degli insegnamenti è libera, puoi scegliere tutti insegnamenti erogati al Primo Semestre oppure tutti insegnamenti erogati al Secondo Semestre.
 </details>
 
 <details>

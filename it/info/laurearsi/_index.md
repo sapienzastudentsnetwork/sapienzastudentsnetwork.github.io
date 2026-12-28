@@ -1,7 +1,7 @@
 ---
 title: Laurearsi
 bookCollapseSection: true
-weight: 7
+weight: 8
 layout: 'index-page'
 type: 'page'
 ---

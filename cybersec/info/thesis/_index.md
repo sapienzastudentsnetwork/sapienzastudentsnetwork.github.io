@@ -1,7 +1,7 @@
 ---
-title: Terzo Anno
+title: Thesis
 bookCollapseSection: true
-weight: 6
+weight: 4
 layout: 'index-page'
 type: 'page'
 ---

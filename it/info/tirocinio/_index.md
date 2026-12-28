@@ -1,7 +1,8 @@
 ---
 title: Tirocinio
 bookCollapseSection: true
-weight: 5
+weight: 7
 layout: 'index-page'
-type: 'page' 
+type: 'page'
+aliases: ["/it/info/terzo-anno/tirocinio"]
 ---

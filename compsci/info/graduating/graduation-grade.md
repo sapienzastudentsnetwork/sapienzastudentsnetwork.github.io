@@ -1,5 +1,6 @@
 ---
 title: Graduation Grade
+weight: 2
 aliases: ["/29932/info/graduating/graduation-grade"]
 ---
 # Calculation of Graduation Grade
@@ -8,6 +9,12 @@ aliases: ["/29932/info/graduating/graduation-grade"]
 <i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i> **Warning**
 
 This page is based on the guidelines in effect as per the CAD meeting of 06/22/2016.
+{{% /hint %}}
+
+{{% hint info %}}
+<i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> **Telegram Topic**
+
+There is also a dedicated [Thesis / Graduation guidelines](https://telegram.me/computersciencesapienza/9476) topic in the Computer Science Telegram group, managed by students, for questions about thesis and graduation procedures.
 {{% /hint %}}
 
 The graduation grade is decided by the Graduation Committee based on the final exam, the evaluators' judgment, and the candidate's curriculum. The grade is expressed out of 110 and is calculated as follows:

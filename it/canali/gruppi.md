@@ -115,7 +115,7 @@ I gruppi generali su Telegram riuniscono **tutti** gli studenti e le studentesse
 
 ### Terzo Anno
 
-Il terzo anno è a **canale unificato** anziché diviso in due canali e molti insegnamenti sono a scelta (vedi la [pagina sul percorso formativo](/it/info/terzo-anno/percorso-formativo) per ulteriori informazioni in merito).
+Il terzo anno è a **canale unificato** anziché diviso in due canali e molti insegnamenti sono a scelta (vedi la [pagina sul percorso formativo](/it/info/percorso-formativo) per ulteriori informazioni in merito).
 
 #### Insegnamenti obbligatori
 
@@ -130,7 +130,7 @@ Il terzo anno è a **canale unificato** anziché diviso in due canali e molti in
 {{% hint info %}}
 <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> **Insegnamenti a scelta esterni**
 
-Al terzo anno è possibile scegliere insegnamenti di **altri corsi di laurea**, purché siano coerenti con il piano di studi e vengano [approvati di conseguenza](/it/info/terzo-anno/percorso-formativo/#come-scegliere-gli-insegnamenti-esterni).
+Al terzo anno è possibile scegliere insegnamenti di **altri corsi di laurea**, purché siano coerenti con il piano di studi e vengano [approvati di conseguenza](/it/info/percorso-formativo/#come-scegliere-gli-insegnamenti-esterni).
 
 Nella lista che segue sono indicati i gruppi di alcuni insegnamenti del corso di laurea in Applied Computer Science and Artificial Intelligence (**ACSAI**), tipicamente scelti anche da studenti di Informatica.
 

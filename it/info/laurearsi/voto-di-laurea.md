@@ -1,5 +1,6 @@
 ---
 title: Voto di Laurea
+weight: 2
 aliases: ["/voto-di-laurea", "/it/voto-di-laurea", "/it/laurearsi/calcolo-voto-di-laurea", "/it/laurearsi/calcolo-voto-laurea"]
 ---
 

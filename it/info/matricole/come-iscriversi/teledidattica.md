@@ -180,7 +180,7 @@ La compilazione al 1° anno è necessaria per effettuare la scelta dell'insegnam
 * `AAF2512` – Inglese ESP (livello B1)
 * `AAF1902` – Lingua Inglese (livello B2)
 
-Per tutte le modalità operative, le finestre temporali e le istruzioni dettagliate sulla presentazione del piano di studi, consulta la guida dedicata al [Percorso Formativo (Teledidattica)](/it/info/terzo-anno/percorso-formativo/teledidattica/). Il docente di riferimento della Commissione è il prof. Angelo Spognardi.
+Per tutte le modalità operative, le finestre temporali e le istruzioni dettagliate sulla presentazione del piano di studi, consulta la guida dedicata al [Percorso Formativo (Teledidattica)](/it/info/percorso-formativo/teledidattica/). Il docente di riferimento della Commissione è il prof. Angelo Spognardi.
 
 ## Obblighi Formativi Aggiuntivi (OFA)
 

@@ -41,6 +41,6 @@ Nel secondo anno (i cui insegnamenti sono tutti obbligatori) viene completata la
 
 Nel terzo anno si completa la formazione informatica con due insegnamenti obbligatori nell'area dell'ingegneria del software e degli automi, calcolabilità e complessità, e si offre allo studente la possibilità di scegliere in quale direzione approfondire la propria preparazione: potrà quindi orientarsi verso insegnamenti a carattere più teorico o più applicativo, sempre offrendo una visione delle metodologie necessarie nei relativi campi. Completano il terzo anno i crediti a scelta dello studente, un tirocinio formativo obbligatorio e l'esame di laurea.
 
-Per avere più dettagli su come compilare il percorso formativo e una lista di corsi che è possibile scegliere, consulta la pagina sul [Percorso Formativo](/it/info/terzo-anno/percorso-formativo/).
+Per avere più dettagli su come compilare il percorso formativo e una lista di corsi che è possibile scegliere, consulta la pagina sul [Percorso Formativo](/it/info/percorso-formativo/).
 
-Per avere più dettagli su come svolgere il tirocinio formativo, consulta la pagina sul [Tirocinio Formativo](/it/info/terzo-anno/tirocinio/introduzione-al-tirocinio/).
+Per avere più dettagli su come svolgere il tirocinio formativo, consulta la pagina sul [Tirocinio Formativo](/it/info/tirocinio/introduzione-al-tirocinio/).

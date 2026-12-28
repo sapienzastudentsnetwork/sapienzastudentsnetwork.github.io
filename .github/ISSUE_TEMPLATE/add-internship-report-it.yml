@@ -1,48 +1,79 @@
-name: "Aggiunta relazione di tirocinio - Italian"
-description: "Aggiungi una relazione di tirocinio alle pagine 'tirocinio', versione Italiana"
-title: "Aggiunta relazione di tirocinio"  
-labels: Internship Report  
+name: "Aggiunta relazione di tirocinio / tesi - Italiano"
+description: "Aggiungi una relazione di tirocinio triennale o una tesi magistrale alle pagine condivise di esempi (versione Italiana)"
+title: "Aggiunta relazione di tirocinio / tesi"
+labels: Internship Report
 assignees: Lorenzoantonelli,simbianco
 body:
   - type: input
     id: author
     attributes:
-      label: "Autore Relazione"
+      label: "Autore"
       placeholder: "es: Mario Rossi"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: "Livello"
+      description: "Indica se si tratta di una relazione di tirocinio triennale o di una tesi magistrale."
+      options:
+        - "Triennale (bsc)"
+        - "Magistrale (msc)"
+    validations:
+      required: true
+  - type: dropdown
+    id: degree
+    attributes:
+      label: "Corso di laurea"
+      options:
+        - "Informatica"
+        - "ACSAI"
+        - "Computer Science"
+        - "Cybersecurity"
+        - "Data Science"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Lingua dell'elaborato"
+      options:
+        - "Italiano (it)"
+        - "English (en)"
     validations:
       required: true
   - type: input
     id: topic
     attributes:
-      label: "Topic Relazione (Deve essere breve!)"
+      label: "Topic (Deve essere breve!)"
       placeholder: "es: Machine Learning"
     validations:
       required: true
   - type: textarea
     id: desc
     attributes:
-      label: "Titolo Relazione"
+      label: "Titolo"
       placeholder: "es: Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-      value: 
+      value:
     validations:
       required: true
   - type: input
     id: link
     attributes:
-      label: "Link Relazione"
-      placeholder: "es: Github, Google Drive, ..."
-      value: 
+      label: "Link"
+      placeholder: "es: GitHub, Google Drive, ..."
+      value:
     validations:
       required: true
   - type: checkboxes
     id: declarations
     attributes:
-      label: Aggiungendo questa relazione di tirocinio alla pagina dichiaro che
+      label: Aggiungendo questa relazione di tirocinio / tesi alla pagina dichiaro che
       description: Devi selezionare tutte le opzioni.
       options:
-        - label: Sono l'autore della relazione di tirocinio o ho ricevuto l'autorizzazione per condividerla dall'autore
+        - label: Sono l'autore della relazione di tirocinio / tesi o ho ricevuto l'autorizzazione per condividerla dall'autore
           required: true
-        - label: Desidero che la relazione di tirocinio sia condivisa con gli studenti nelle pagine dedicate di sapienzastudents.net
+        - label: Desidero che la relazione di tirocinio / tesi sia condivisa con gli studenti nelle pagine dedicate di sapienzastudents.net
           required: true
-        - label: Posso richiedere la rimozione della relazione di tirocinio in qualsiasi momento aprendo una nuova issue su GitHub
+        - label: Posso richiedere la rimozione della relazione di tirocinio / tesi in qualsiasi momento aprendo una nuova issue su GitHub
           required: true

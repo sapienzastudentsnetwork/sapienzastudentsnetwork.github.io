@@ -1,11 +1,16 @@
 ---
 title: "Introduzione al Tirocinio"
 bookHidden: false
-aliases: ["/tirocinio", "/it/tirocinio", "/informatica/tirocinio"]
+aliases: ["/tirocinio", "/it/tirocinio", "/informatica/tirocinio", "/it/info/terzo-anno/tirocinio/introduzione-al-tirocinio"]
 weight: 1
 ---
 
 # Introduzione al Tirocinio
+
+{{% hint info %}}
+<i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i>
+Questa pagina è basata sulla sezione "Laurearsi" della [pagina "Frequentare" di Informatica](https://corsidilaurea.uniroma1.it/it/course/33503/attendance) e sul [Calendario delle sessioni di laurea delle triennali DI](https://docs.google.com/spreadsheets/d/e/2PACX-1vT3r_zK4EmZqir9RQCYouHwmQ7dXV-4mrHYKnvIdhUXT12paZzfP3DxqUXsaGy8G8NMw9REfIlfv-dd/pubhtml?gid=1099593709&single=true).
+{{% /hint %}}
 
 {{% hint info %}}
 <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> **Gruppo Telegram**
@@ -48,11 +53,11 @@ Se hai già scelto la sessione in cui vuoi laurearti, procedi a ritroso:
 
 1. **Richiesta e assegnazione del tirocinio:** scegli la tipologia di tirocinio, segui la procedura e invia i moduli indicati nelle sezioni [tirocinio interno](#come-richiedere-il-tirocinio-interno) o [tirocinio esterno](#come-richiedere-il-tirocinio-esterno). Per il riconoscimento di un'attività lavorativa pregressa, consulta la sezione [dedicata](#come-richiedere-il-riconoscimento-di-unattività-lavorativa-pregressa). Il tirocinio deve risultare assegnato almeno **105 giorni prima della sessione di laurea**. La data di assegnazione corrisponde al momento in cui il docente firma il modulo di assegnazione, fermo restando che la successiva verifica non presenti criticità.
 2. **Per circa tre mesi:** svolgi il tirocinio e prepara la relazione sotto la supervisione del Responsabile Interno, confrontandoti con lui durante il lavoro. Per i tirocini esterni il progetto formativo prevede 375 ore; per quelli interni non viene effettuato un conteggio formale delle ore. Tra l'assegnazione del tirocinio e la consegna della relazione devono comunque trascorrere almeno 90 giorni.
-3. **Entro la scadenza indicata per la sessione:** presenta la [domanda di laurea](../../../laurearsi/domanda-di-laurea/). La scadenza è normalmente collocata circa 30 giorni prima della sessione, ma fa sempre fede il calendario ufficiale. **La scadenza è vincolante: senza una domanda presentata nei termini non è possibile laurearsi nella sessione scelta.**
-4. **Circa 15 giorni prima della seduta:** invia la relazione secondo le istruzioni ricevute dalla Segreteria Didattica. La relazione non va caricata su Infostud.
+3. **Entro la scadenza indicata per la sessione:** presenta la [domanda di laurea](../../laurearsi/domanda-di-laurea/). La scadenza è normalmente collocata circa 30 giorni prima della sessione, ma fa sempre fede il calendario ufficiale. **La scadenza è vincolante: senza una domanda presentata nei termini non è possibile laurearsi nella sessione scelta.**
+4. **Circa 15 giorni prima della seduta:** invia la relazione via email a `segr.didattica@di.uniroma1.it` con frontespizio firmato da docente e studente, salvata come `cognome_tirocinio.pdf`, entro la scadenza del calendario del Dipartimento (tipicamente il venerdì entro le ore 08:00). La relazione non va caricata su Infostud.
 5. **Negli ultimi 7/5 giorni:** quando l'appello è disponibile, prenota su Infostud la prova di tirocinio/prova finale e controlla il prospetto con luogo e orario della seduta.
 
-Le scadenze esatte cambiano da una sessione all'altra: consulta il [calendario dell'anno accademico in cui intendi laurearti](/it/insegnamenti/calendari/). Per la procedura consulta invece la pagina sulla [domanda di laurea](../../../laurearsi/domanda-di-laurea/) e, per il punteggio finale, quella dedicata al [voto di laurea](../../../laurearsi/voto-di-laurea/).
+Le scadenze esatte cambiano da una sessione all'altra: consulta il [calendario dell'anno accademico in cui intendi laurearti](/it/insegnamenti/calendari/). Per la procedura consulta invece la pagina sulla [domanda di laurea](../../laurearsi/domanda-di-laurea/) e, per il punteggio finale, quella dedicata al [voto di laurea](../../laurearsi/voto-di-laurea/).
 
 ## Quale tirocinio fa più per me?
 

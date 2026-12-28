@@ -1,0 +1,149 @@
+{{- $lang := .Get "lang" | default "en" -}}
+{{- $level := .Get "level" | default "bsc" -}}
+{{- $degreeCode := .Get "degreeCode" -}}
+
+{{- $prereqLinks := dict
+  "33503" "[Assegnazione del Tirocinio](/it/info/tirocinio/introduzione-al-tirocinio/)"
+  "33502" "[Internship](/acsai/info/internship/introduction-to-internships/)"
+  "33508" "[Thesis assignment](/compsci/info/thesis/introduction-to-thesis/)"
+  "33516" "[Thesis assignment](/cybersec/info/thesis/introduction-to-thesis/)"
+  "33519" "[Master's thesis assignment](https://corsidilaurea.uniroma1.it/en/course/33519/attendance)"
+-}}
+{{- $calendarLinks := dict
+  "33503" "[Calendario](/it/insegnamenti/calendari/)"
+  "33502" "[Calendar](/acsai/courses/calendars/)"
+  "33508" "[Calendar](/compsci/courses/calendars/)"
+  "33516" "[Calendar](/cybersec/courses/calendars/)"
+  "33519" "[Calendar](/datasci/courses/calendars/)"
+-}}
+{{- $attendanceLinks := dict
+  "33503" `[pagina "Frequentare" di Informatica](https://corsidilaurea.uniroma1.it/it/course/33503/attendance)`
+  "33502" `["Attendance" page of ACSAI](https://corsidilaurea.uniroma1.it/en/course/33502/attendance)`
+  "33508" `["Attendance" page of Computer Science](https://corsidilaurea.uniroma1.it/en/course/33508/attendance)`
+  "33516" `["Attendance" page of Cybersecurity](https://corsidilaurea.uniroma1.it/en/course/33516/attendance)`
+  "33519" `["Attendance" page of Data Science](https://corsidilaurea.uniroma1.it/en/course/33519/attendance)`
+-}}
+{{- $attendanceHtmlLinks := dict
+  "33503" `sezione "Laurearsi" della <a href="https://corsidilaurea.uniroma1.it/it/course/33503/attendance" rel="noopener noreferrer" target="_blank">pagina "Frequentare" di Informatica</a>`
+  "33502" `the "Graduate" section of the <a href="https://corsidilaurea.uniroma1.it/en/course/33502/attendance" rel="noopener noreferrer" target="_blank">"Attendance" page of ACSAI</a>`
+  "33508" `the "Graduate" section of the <a href="https://corsidilaurea.uniroma1.it/en/course/33508/attendance" rel="noopener noreferrer" target="_blank">"Attendance" page of Computer Science</a>`
+  "33516" `the "Graduate" section of the <a href="https://corsidilaurea.uniroma1.it/en/course/33516/attendance" rel="noopener noreferrer" target="_blank">"Attendance" page of Cybersecurity</a>`
+  "33519" `the "Graduate" section of the <a href="https://corsidilaurea.uniroma1.it/en/course/33519/attendance" rel="noopener noreferrer" target="_blank">"Attendance" page of Data Science</a>`
+-}}
+
+{{- $prereq := index $prereqLinks $degreeCode | default "[Thesis / Internship](#)" -}}
+{{- $calendar := index $calendarLinks $degreeCode | default "[Calendar](#)" -}}
+{{- $attendance := index $attendanceLinks $degreeCode | default `[University Course Catalogue](https://corsidilaurea.uniroma1.it/)` -}}
+{{- $attendanceHtml := index $attendanceHtmlLinks $degreeCode | default `the <a href="https://corsidilaurea.uniroma1.it/" rel="noopener noreferrer" target="_blank">University Course Catalogue</a>` -}}
+
+{{- $docFile := "content/i3s/en/graduating/graduation-application.md" -}}
+{{- $thesisOrReport := "Master's Thesis" -}}
+{{- $logoNote := "" -}}
+{{- $marchExtra := "" -}}
+{{- $submissionSection := "" -}}
+{{- $telegramHint := "" -}}
+
+{{- if eq $degreeCode "33503" -}}
+  {{- $telegramHint = `<blockquote class="book-hint info"><i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>Gruppo Telegram</strong><br><br>È disponibile anche il gruppo Telegram <a href="https://t.me/+2SvebeG5BS0yYzc8" rel="noopener noreferrer" target="_blank">Tirocinio - Laurea (Internship - Graduation)</a>, gestito tra studenti e studentesse delle triennali, dedicato agli argomenti laurea e tirocinio.</blockquote>` -}}
+{{- else if eq $degreeCode "33502" -}}
+  {{- $telegramHint = `<blockquote class="book-hint info"><i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>Telegram Group</strong><br><br>There is also the <a href="https://t.me/+2SvebeG5BS0yYzc8" rel="noopener noreferrer" target="_blank">Tirocinio - Laurea (Internship - Graduation)</a> Telegram group, managed by Bachelor's students, dedicated to internship and graduation topics.</blockquote>` -}}
+{{- else if eq $degreeCode "33508" -}}
+  {{- $telegramHint = `<blockquote class="book-hint info"><i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>Telegram Topic</strong><br><br>There is also a dedicated <a href="https://telegram.me/computersciencesapienza/9476" rel="noopener noreferrer" target="_blank">Thesis / Graduation guidelines</a> topic in the Computer Science Telegram group, managed by students, for questions about thesis and graduation procedures.</blockquote>` -}}
+{{- end -}}
+
+{{- if eq $lang "it" -}}
+  {{- $docFile = "content/i3s/it/laurearsi/domanda-di-laurea.md" -}}
+  {{- if eq $level "bsc" -}}
+    {{- $thesisOrReport = "Relazione di Tirocinio" -}}
+    {{- $logoNote = " (per la triennale sostituire la parola \"tesi\" con \"relazione di tirocinio\")" -}}
+    {{- $marchExtra = `<br><br>Inoltre, chi si laurea in una delle due sessioni di marzo 2027 <strong>non potrà immatricolarsi a un corso di laurea magistrale per l'a.a. 2026/2027</strong> (ai fini dell'immatricolazione magistrale resta valida la scadenza del 31 gennaio) e dovrà attendere l'a.a. 2027/2028.` -}}
+    {{- if eq $degreeCode "33503" -}}
+      {{- $marchExtra = printf `%s<br><br>Per gli studenti iscritti al corso di <strong>Informatica erogato in modalità a distanza</strong> che si laureano nella I sessione 2026/2027, vanno comunque versate entrambe le rate del 2026/2027, anche se la scadenza della seconda rata cade a marzo 2027.` $marchExtra -}}
+    {{- end -}}
+    {{- $submissionSection = printf `## Consegna della Relazione di Tirocinio
+
+<blockquote class="book-hint warning">
+<i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i>
+<strong>La relazione di tirocinio non va caricata su Infostud</strong><br><br>
+Per Informatica (sia con i nuovi codici <strong>33503/33504</strong> sia con i precedenti <strong>29923/29400</strong>, tutti afferenti al DM 270/04) la relazione di tirocinio <strong>non va caricata su Infostud</strong>. (L'obbligo di upload su Infostud indicato nel Promemoria I3S per le triennali riguarda solo i corsi storici pre-2009 del DM 509/99.)
+</blockquote>
+
+Una volta chiusa la finestra della domanda di laurea, dovrai:
+
+1. **Inviare la relazione via email** a [segr.didattica@di.uniroma1.it](mailto:segr.didattica@di.uniroma1.it), con **frontespizio firmato sia dal docente sia dallo studente**, salvata nel formato **<code>cognome_tirocinio.pdf</code>**, entro la scadenza indicata nel [calendario delle sessioni di laurea del Dipartimento](https://docs.google.com/spreadsheets/d/e/2PACX-1vT3r_zK4EmZqir9RQCYouHwmQ7dXV-4mrHYKnvIdhUXT12paZzfP3DxqUXsaGy8G8NMw9REfIlfv-dd/pubhtml?gid=1099593709&single=true) (tipicamente il venerdì **entro le ore 08:00**, circa 15 giorni prima della sessione).
+2. **Negli ultimi 7/5 giorni prima della seduta**: prenotare su Infostud la prova di tirocinio/prova finale quando l'appello viene aperto e controllare il prospetto con data, orario e aula della discussione.
+
+Per tutti i dettagli sul cronoprogramma e sulle modalità di tirocinio consulta la guida [Introduzione al Tirocinio](/it/info/tirocinio/introduzione-al-tirocinio/) e la %s.` $attendance -}}
+  {{- end -}}
+{{- else -}}
+  {{- if eq $level "bsc" -}}
+    {{- $thesisOrReport = "Internship Report" -}}
+    {{- $logoNote = " (for Bachelor's degrees, replace the word \"thesis\" with \"internship report\")" -}}
+    {{- $marchExtra = `<br><br>Furthermore, students graduating in either of the two March 2027 sessions <strong>cannot enroll in a Master's degree programme for A.Y. 2026/2027</strong> (the 31 January graduation deadline still applies for Master's enrollment) and must wait until A.Y. 2027/2028.` -}}
+    {{- $submissionSection = printf `## Submitting the Internship Report
+
+<blockquote class="book-hint warning">
+<i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i>
+<strong>Do not upload the internship report to Infostud</strong><br><br>
+For ACSAI (both the current code <strong>33502</strong> and the previous code <strong>30786</strong>, both under DM 270/04), the internship report must <strong>not</strong> be uploaded to Infostud. (The Bachelor's upload rule in the I3S checklist applies only to historical pre-2009 DM 509/99 degrees.)
+</blockquote>
+
+After the graduation application window closes, you must:
+
+1. **Send the report by email** to [segr.didattica@di.uniroma1.it](mailto:segr.didattica@di.uniroma1.it) with the **title page signed by both the professor and the student**, saved as **<code>surname_internship.pdf</code>**, by the deadline published in the [Department's Bachelor's Graduation Session Calendar](https://docs.google.com/spreadsheets/d/e/2PACX-1vT3r_zK4EmZqir9RQCYouHwmQ7dXV-4mrHYKnvIdhUXT12paZzfP3DxqUXsaGy8G8NMw9REfIlfv-dd/pubhtml?gid=1099593709&single=true) (typically Friday **by 08:00 AM**, approximately 15 days before the session).
+2. **During the final 7/5 days before the defense**: book the internship/final exam call on Infostud once available and check the published schedule for the room and time.
+
+For the full timeline and internship rules, check the [Introduction to Internship](/acsai/info/internship/introduction-to-internships/) guide and the %s.` $attendance -}}
+  {{- else if or (eq $degreeCode "33508") (eq $degreeCode "33516") -}}
+    {{- $thesisPath := "/compsci/info/thesis/introduction-to-thesis/" -}}
+    {{- if eq $degreeCode "33516" -}}
+      {{- $thesisPath = "/cybersec/info/thesis/introduction-to-thesis/" -}}
+    {{- end -}}
+    {{- $submissionSection = printf `## Final Thesis Upload (Infostud + Email)
+
+<blockquote class="book-hint warning">
+<i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i>
+<strong>Mandatory upload and Department deadline</strong><br><br>
+For Master's degree students, <strong>uploading the final non-editable PDF of the thesis to Infostud is mandatory</strong> to be admitted to the graduation session. In addition, the deadline to follow is the one published in the <strong>degree programme's graduation calendar</strong> (typically ~15 days before, Friday by 08:00 AM), <strong>NOT</strong> the generic "7 days before" deadline stated in the general I3S checklist.
+</blockquote>
+
+Once your graduation application has been approved by the Student Office:
+
+1. Open **Degree Courses > Exams > Graduation Application** on Infostud and click **Modify** (*Modifica*).
+2. Optionally select the thesis language, attach the final non-editable PDF using **Add thesis** (*Aggiungi tesi*), and click **Submit thesis** (*Invia tesi*).
+3. **Email the exact same PDF** saved as **<code>surname_thesis.pdf</code>** to [segr.didattica@di.uniroma1.it](mailto:segr.didattica@di.uniroma1.it) by the deadline in the [Department's Master's Graduation Session Calendar](https://docs.google.com/spreadsheets/d/e/2PACX-1vT3r_zK4EmZqir9RQCYouHwmQ7dXV-4mrHYKnvIdhUXT12paZzfP3DxqUXsaGy8G8NMw9REfIlfv-dd/pubhtml?gid=0&single=true) (typically Friday **by 08:00 AM**, approximately 15 days before the session).
+4. **Need to replace the uploaded file?** Check with your advisor whether this is still allowed and until when: your advisor must first delete the initial approval before the deadline, then you can upload the new file and resubmit it for approval.
+5. **Approximately 7 days before the defense**: the Academic Office emails all graduating students with the published schedule and defense details. **Printed copies of the thesis are not required.**
+
+For thesis assignment rules (60 CFU / 180 days before), internal vs external theses, and the full backward timeline, see the [Introduction to Thesis](%s) guide and the %s.` $thesisPath $attendance -}}
+  {{- else -}}
+    {{- $submissionSection = printf `## Final Thesis Upload on Infostud
+
+<blockquote class="book-hint warning">
+<i class="fa-solid fa-triangle-exclamation" style="color: #FFD43B;"></i>
+<strong>Mandatory upload for Master's degree students</strong><br><br>
+For all Master's degree students, <strong>uploading the final non-editable PDF of the thesis to Infostud is mandatory</strong> to be admitted to the graduation session. Unless stricter deadlines are set by your degree programme, the I3S checklist sets the upload deadline at <strong>at least 7 days before your actual defense date</strong>.
+</blockquote>
+
+Once your graduation application has been approved by the Student Office:
+
+1. Open **Degree Courses > Exams > Graduation Application** on Infostud and click **Modify** (*Modifica*).
+2. Optionally select the thesis language, attach the final non-editable PDF using **Add thesis** (*Aggiungi tesi*), and click **Submit thesis** (*Invia tesi*).
+3. **Need to replace the uploaded file?** Check with your advisor whether this is still allowed and until when: your advisor must first delete the initial approval before the deadline, then you can upload the new file and resubmit it for approval.
+
+For programme-specific thesis requirements, forms, and any additional submission deadlines, always check the %s or contact [datascience@i3s.uniroma1.it](mailto:datascience@i3s.uniroma1.it).` $attendance -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $content := $docFile | readFile | replaceRE "^---[\\s\\S]+?---" "" -}}
+{{- $content = replace $content "{{PREREQ_WORK_LINK}}" $prereq -}}
+{{- $content = replace $content "{{CALENDAR_LINK}}" $calendar -}}
+{{- $content = replace $content "{{COURSE_ATTENDANCE_LINK}}" $attendance -}}
+{{- $content = replace $content "{{COURSE_ATTENDANCE_HTML}}" $attendanceHtml -}}
+{{- $content = replace $content "{{THESIS_OR_REPORT}}" $thesisOrReport -}}
+{{- $content = replace $content "{{SUBMISSION_SECTION}}" $submissionSection -}}
+{{- $content = replace $content "{{MARCH_EXT_EXTRA}}" $marchExtra -}}
+{{- $content = replace $content "{{LOGO_NOTE}}" $logoNote -}}
+{{- $content = replace $content "{{TELEGRAM_HINT}}" $telegramHint -}}
+{{- $content | markdownify | safeHTML -}}
+{{ partial "generateToc" . }}

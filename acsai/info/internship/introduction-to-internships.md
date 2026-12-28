@@ -1,11 +1,16 @@
 ---
 title: "Introduction to Internship"
 bookHidden: false
-aliases: ["/internship", "/acsai/internship"]
+aliases: ["/internship", "/acsai/internship", "/acsai/info/third-year/internship/introduction-to-internships", "/30786/info/third-year/internship/introduction-to-internships"]
 weight: 1
 ---
 
 # Introduction to Internship
+
+{{% hint info %}}
+<i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i>
+This page is based on the "Graduate" section of the ["Attendance" page of ACSAI](https://corsidilaurea.uniroma1.it/en/course/33502/attendance) and the [DI Bachelor's Graduation Session Calendar](https://docs.google.com/spreadsheets/d/e/2PACX-1vT3r_zK4EmZqir9RQCYouHwmQ7dXV-4mrHYKnvIdhUXT12paZzfP3DxqUXsaGy8G8NMw9REfIlfv-dd/pubhtml?gid=1099593709&single=true).
+{{% /hint %}}
 
 {{% hint info %}}
 <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> **Telegram Group**
@@ -48,11 +53,11 @@ Once you have chosen the graduation session you are aiming for, work backwards:
 
 1. **Internship request and assignment:** choose the type of internship, follow the relevant procedure and submit the forms listed under [internal internship](#how-to-apply-for-the-internship-internal) or [external internship](#how-to-apply-for-the-internship-external). For recognition of previous work activity, see the [dedicated section](#how-to-request-recognition-of-previous-work-activity). The internship must have been assigned at least **105 days before the graduation session**. The assignment date corresponds to when the professor signs the internship assignment form, provided that the subsequent checks do not reveal any issues.
 2. **For approximately three months:** complete the internship and write the report under the supervision of your Internal Supervisor, consulting them throughout the work. External training projects provide for 375 hours; internal internships are not subject to formal hour tracking. In every case, at least 90 days must elapse between the internship assignment and submission of the report.
-3. **By the deadline for the selected session:** submit the [graduation application](../../../graduating/graduation-application/). The deadline is normally around 30 days before the session, but the official calendar always takes precedence. **The deadline is binding: without an application submitted on time, you cannot graduate in the selected session.**
-4. **Approximately 15 days before the graduation date:** send the report according to the instructions received from the Educational Affairs Office. Do not upload the report to Infostud.
+3. **By the deadline for the selected session:** submit the [graduation application](../../graduating/graduation-application/). The deadline is normally around 30 days before the session, but the official calendar always takes precedence. **The deadline is binding: without an application submitted on time, you cannot graduate in the selected session.**
+4. **Approximately 15 days before the graduation date:** send the report by email to `segr.didattica@di.uniroma1.it` with the title page signed by both the professor and the student, saved as `surname_internship.pdf`, by the deadline in the Department's calendar (typically Friday by 08:00 AM). The report must not be uploaded to Infostud.
 5. **During the final 7/5 days:** once the exam session is available, book the internship/final examination on Infostud and check the published schedule for the place and time.
 
-Exact deadlines vary between sessions: check the [calendar for the academic year in which you intend to graduate](/acsai/courses/calendars/). For the procedure, see the [graduation-application page](../../../graduating/graduation-application/), and for the final score see the [graduation-grade page](../../../graduating/graduation-grade/).
+Exact deadlines vary between sessions: check the [calendar for the academic year in which you intend to graduate](/acsai/courses/calendars/). For the procedure, see the [graduation-application page](../../graduating/graduation-application/), and for the final score see the [graduation-grade page](../../graduating/graduation-grade/).
 
 
 ## Which Internship Is Best for Me?

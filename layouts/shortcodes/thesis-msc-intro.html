@@ -1,0 +1,24 @@
+{{- $degreeCode := .Get "degreeCode" -}}
+
+{{- $degreeName := "Computer Science" -}}
+{{- $calendarLink := "[Calendar](/compsci/courses/calendars/)" -}}
+{{- $attendanceURL := "https://corsidilaurea.uniroma1.it/en/course/33508/attendance" -}}
+{{- $gradGradeInline := ", and for the final score see the [graduation grade page](../../graduating/graduation-grade/)" -}}
+{{- $telegramHint := `<blockquote class="book-hint info"><i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>Telegram Topic</strong><br><br>There is also a dedicated <a href="https://telegram.me/computersciencesapienza/9476" rel="noopener noreferrer" target="_blank">Thesis / Graduation guidelines</a> topic in the Computer Science Telegram group, managed by students, for questions and discussion on thesis and graduation procedures.</blockquote>` -}}
+
+{{- if eq $degreeCode "33516" -}}
+  {{- $degreeName = "Cybersecurity" -}}
+  {{- $calendarLink = "[Calendar](/cybersec/courses/calendars/)" -}}
+  {{- $attendanceURL = "https://corsidilaurea.uniroma1.it/en/course/33516/attendance" -}}
+  {{- $gradGradeInline = "" -}}
+  {{- $telegramHint = "" -}}
+{{- end -}}
+
+{{- $content := "content/di/en/thesis/introduction-to-thesis.md" | readFile | replaceRE "^---[\\s\\S]+?---" "" -}}
+{{- $content = replace $content "{{DEGREE_NAME}}" $degreeName -}}
+{{- $content = replace $content "{{CALENDAR_LINK}}" $calendarLink -}}
+{{- $content = replace $content "{{COURSE_ATTENDANCE_URL}}" $attendanceURL -}}
+{{- $content = replace $content "{{GRAD_GRADE_INLINE}}" $gradGradeInline -}}
+{{- $content = replace $content "{{TELEGRAM_HINT}}" $telegramHint -}}
+{{- $content | markdownify | safeHTML -}}
+{{ partial "generateToc" . }}

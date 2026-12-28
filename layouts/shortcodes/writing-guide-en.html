@@ -1,0 +1,54 @@
+{{- $level := .Get "level" | default "bsc" -}}
+{{- $degreeCode := .Get "degreeCode" | default "33502" -}}
+
+{{- $pageTitle := "How to Write the Internship Report" -}}
+{{- $introParagraph := "The internship report is an important document that summarizes the training experience carried out during the internship. Although there are no strict official guidelines for writing the report, here you will find practical advice to structure and produce a high-quality document." -}}
+{{- $introLink := `<a href="../introduction-to-internships/">introduction to internships</a>` -}}
+{{- $examplesTitle := "Internship Report Examples" -}}
+{{- $examplesLink := `<a href="../report-examples/">dedicated examples page</a>` -}}
+{{- $docTerm := "internship report" -}}
+{{- $docTermPlural := "internship reports" -}}
+{{- $docTermCap := "Report" -}}
+{{- $templateNote := "Although designed for a thesis, it works smoothly for an internship report as well." -}}
+{{- $logoNote := " (replace the word \"thesis\" with \"internship report\")" -}}
+{{- $lengthNote := "There is no mandatory page count for the internship report. However, we recommend writing at least **30 pages**. Quality and clarity matter more than raw length, so focus on presenting your work thoroughly." -}}
+{{- $telegramHint := "" -}}
+{{- $submissionReminder := "" -}}
+
+{{- if eq $degreeCode "33502" -}}
+  {{- $telegramHint = `<blockquote class="book-hint info"><i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>Telegram Group</strong><br><br>There is also the <a href="https://t.me/+2SvebeG5BS0yYzc8" rel="noopener noreferrer" target="_blank">Tirocinio - Laurea (Internship - Graduation)</a> Telegram group, managed by Bachelor's students, dedicated to thesis and internship topics.</blockquote>` -}}
+{{- else if eq $degreeCode "33508" -}}
+  {{- $telegramHint = `<blockquote class="book-hint info"><i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>Telegram Topic</strong><br><br>There is also a dedicated <a href="https://telegram.me/computersciencesapienza/9476" rel="noopener noreferrer" target="_blank">Thesis / Graduation guidelines</a> topic in the Computer Science Telegram group, managed by students, for questions and discussion on thesis and graduation procedures.</blockquote>` -}}
+{{- end -}}
+
+{{- if eq $level "msc" -}}
+  {{- $pageTitle = "How to Write the Master's Thesis" -}}
+  {{- $introParagraph = "The Master's thesis is an original written document **in English** that presents an applied, experimental, or research-oriented study carried out during your second year. Here you will find practical advice on tools, formatting, and structure to produce a high-quality thesis." -}}
+  {{- $introLink = `<a href="../introduction-to-thesis/">introduction to the Master's thesis</a>` -}}
+  {{- $examplesTitle = "Master's Thesis Examples" -}}
+  {{- $examplesLink = `<a href="../thesis-examples/">dedicated examples page</a>` -}}
+  {{- $docTerm = "Master's thesis" -}}
+  {{- $docTermPlural = "Master's theses" -}}
+  {{- $docTermCap = "Thesis" -}}
+  {{- $templateNote = "Configure it for a Master's degree thesis written in English." -}}
+  {{- $logoNote = "" -}}
+  {{- $lengthNote = "There is no fixed mandatory page count for the Master's thesis. Agree on the scope, structure, and expected length directly with your advisor, prioritizing clarity, rigor, and completeness over raw page count." -}}
+  {{- $submissionReminder = " Remember to export the final non-editable PDF, upload it to Infostud, and send the exact same file to the Academic Office by the programme deadline (printed copies are not required)." -}}
+{{- end -}}
+
+{{- $content := "content/di/en/writing-guide.md" | readFile | replaceRE "^---[\\s\\S]+?---" "" -}}
+{{- $content = replace $content "{{PAGE_TITLE}}" $pageTitle -}}
+{{- $content = replace $content "{{INTRO_PARAGRAPH}}" $introParagraph -}}
+{{- $content = replace $content "{{INTRO_LINK}}" $introLink -}}
+{{- $content = replace $content "{{TELEGRAM_HINT}}" $telegramHint -}}
+{{- $content = replace $content "{{EXAMPLES_TITLE}}" $examplesTitle -}}
+{{- $content = replace $content "{{EXAMPLES_LINK}}" $examplesLink -}}
+{{- $content = replace $content "{{DOC_TERM_PLURAL}}" $docTermPlural -}}
+{{- $content = replace $content "{{DOC_TERM_CAP}}" $docTermCap -}}
+{{- $content = replace $content "{{DOC_TERM}}" $docTerm -}}
+{{- $content = replace $content "{{TEMPLATE_NOTE}}" $templateNote -}}
+{{- $content = replace $content "{{LOGO_NOTE}}" $logoNote -}}
+{{- $content = replace $content "{{LENGTH_NOTE}}" $lengthNote -}}
+{{- $content = replace $content "{{SUBMISSION_REMINDER}}" $submissionReminder -}}
+{{- $content | markdownify | safeHTML -}}
+{{ partial "generateToc" . }}

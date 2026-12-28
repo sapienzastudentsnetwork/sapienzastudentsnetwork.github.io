@@ -1,8 +1,7 @@
 ---
-title: Third Year
-aliases: ["/30786/info/third-year"]
+title: Thesis
 bookCollapseSection: true
-weight: 5
+weight: 6
 layout: 'index-page'
 type: 'page'
 ---
