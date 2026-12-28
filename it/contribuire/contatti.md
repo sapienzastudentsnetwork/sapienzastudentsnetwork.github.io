@@ -1,6 +1,6 @@
 ---
 title: "Gestori wiki"
-aliases: ["/it/contribuire/curatori-progetto"]
+aliases: ["/contribuire/curatori-progetto"]
 bookToC: false
 weight: 2
 layout: 'it'

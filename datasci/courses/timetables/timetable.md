@@ -1,6 +1,6 @@
 ---
 title: "Your timetable"
-aliases: ['/datasci/your-timetable', '/datasci/custom-timetable', '/datasci/courses/your-timetable', '/datasci/courses/custom-timetable', '/33519/courses/timetables/timetable']
+aliases: ["/your-timetable", "/custom-timetable", "/courses/your-timetable", "/courses/custom-timetable"]
 weight: 2
 layout: 'custom-timetable'
 type: 'page'

@@ -1,6 +1,6 @@
 ---
 title: Studente Lavoratore
-aliases: ["/it/info/vita-studenti/studente-lavoratore"]
+aliases: ["/info/vita-studenti/studente-lavoratore"]
 weight: 6
 ---
 

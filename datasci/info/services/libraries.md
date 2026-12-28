@@ -1,6 +1,5 @@
 ---
 title: Libraries and Study Rooms
-aliases: ["/33519/info/services/libraries"]
 weight: 1
 ---
 

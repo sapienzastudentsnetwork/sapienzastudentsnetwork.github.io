@@ -1,6 +1,6 @@
 ---
 title: "Forum Esercizi e Soluzioni"
-aliases: ["/it/canali/forums"]
+aliases: ["/canali/forums"]
 weight: 3
 ---
 

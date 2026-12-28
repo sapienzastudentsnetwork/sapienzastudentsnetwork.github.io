@@ -1,7 +1,7 @@
 ---
 title: "Introduzione al Tirocinio"
 bookHidden: false
-aliases: ["/tirocinio", "/it/tirocinio", "/informatica/tirocinio", "/it/info/terzo-anno/tirocinio/introduzione-al-tirocinio"]
+aliases: ["/tirocinio", "/info/terzo-anno/tirocinio/introduzione-al-tirocinio"]
 weight: 1
 ---
 

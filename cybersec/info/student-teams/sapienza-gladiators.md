@@ -1,6 +1,5 @@
 ---
 title: Sapienza Gladiators
-aliases: ["/29389/info/student-teams/sapienza-gladiators"]
 bookHidden: false
 weight: 4
 ---

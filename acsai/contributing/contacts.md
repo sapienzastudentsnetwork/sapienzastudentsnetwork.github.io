@@ -1,6 +1,6 @@
 ---
 title: "Wiki maintainers"
-aliases: ["/acsai/contributing/project-curators", "/30786/contributing/contacts"]
+aliases: ["/contributing/project-curators"]
 bookToC: false
 weight: 2
 layout: 'acsai'

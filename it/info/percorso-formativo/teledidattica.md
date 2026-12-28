@@ -1,7 +1,7 @@
 ---
 title: "Informatica - teledidattica"
 weight: 3
-aliases: ["/info/terzo-anno/percorso-formativo/percorso-formativo-tele", "/it/info/terzo-anno/percorso-formativo/teledidattica", "/it/info/terzo-anno/percorso-formativo/percorso-formativo-tele"]
+aliases: ["/info/terzo-anno/percorso-formativo/percorso-formativo-tele", "/info/terzo-anno/percorso-formativo/teledidattica"]
 ---
 
 <div class="responsive-tables" hidden></div>

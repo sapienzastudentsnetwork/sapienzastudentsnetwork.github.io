@@ -1,6 +1,5 @@
 ---
 title: "How to contribute"
-aliases: ['/33519/contributing/how-to-contribute']
 bookToC: true
 weight: 1
 ---

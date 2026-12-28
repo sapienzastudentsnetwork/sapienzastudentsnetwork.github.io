@@ -1,6 +1,6 @@
 ---
 title: "Terzo Anno"
-aliases: ["/orari/terzo-anno", "/it/orari/terzo-anno", "/informatica/orari/terzo-anno"]
+aliases: ["/orari/terzo-anno"]
 weight: 3
 layout: 'timetables'
 type: 'page'

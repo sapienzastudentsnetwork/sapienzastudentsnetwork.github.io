@@ -1,6 +1,6 @@
 ---
 title: Sapienza Gladiators
-aliases: ["/it/info/associazioni-studentesche/sapienza-gladiators"]
+aliases: ["/info/associazioni-studentesche/sapienza-gladiators"]
 bookHidden: false
 weight: 4
 ---

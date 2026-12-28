@@ -1,6 +1,6 @@
 ---
 title: "Il tuo orario"
-aliases: ["/orari/orario-custom", "/it/orari/orario-custom", "/informatica/orari/orario-custom"]
+aliases: ["/orari/orario-custom"]
 weight: 4
 layout: 'custom-timetable'
 type: 'page'

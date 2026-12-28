@@ -1,6 +1,5 @@
 ---
 title: Canteens
-aliases: ["/33519/info/services/canteens"]
 weight: 3
 ---
 

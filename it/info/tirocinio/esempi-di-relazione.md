@@ -2,7 +2,7 @@
 title: "Esempi di Relazione"
 bookHidden: false
 weight: 3
-aliases: ["/it/info/terzo-anno/tirocinio/esempi-di-relazione"]
+aliases: ["/info/terzo-anno/tirocinio/esempi-di-relazione"]
 ---
 
 # Esempi di Relazione di Tirocinio

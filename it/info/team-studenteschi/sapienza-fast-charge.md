@@ -1,6 +1,6 @@
 ---
 title: Sapienza Fast Charge
-aliases: ["/it/info/associazioni-studentesche/sapienza-fast-charge"]
+aliases: ["/info/associazioni-studentesche/sapienza-fast-charge"]
 bookHidden: false
 weight: 3
 ---

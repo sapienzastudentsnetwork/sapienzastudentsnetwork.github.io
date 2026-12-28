@@ -1,6 +1,6 @@
 ---
 title: Sapienza Aerospace (SASA)
-aliases: ["/it/info/associazioni-studentesche/sasa"]
+aliases: ["/info/associazioni-studentesche/sasa"]
 bookHidden: false
 weight: 1
 ---

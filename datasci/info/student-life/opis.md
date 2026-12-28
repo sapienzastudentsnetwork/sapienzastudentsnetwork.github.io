@@ -1,6 +1,5 @@
 ---
 title: Student's Opinions (OPIS)
-aliases: ["/33519/info/student-life/opis"]
 weight: 2
 ---
 

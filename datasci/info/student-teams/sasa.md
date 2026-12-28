@@ -1,6 +1,5 @@
 ---
 title: Sapienza Aerospace (SASA)
-aliases: ["/33519/info/student-teams/sasa"]
 bookHidden: false
 weight: 1
 ---

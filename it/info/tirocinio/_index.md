@@ -4,5 +4,5 @@ bookCollapseSection: true
 weight: 7
 layout: 'index-page'
 type: 'page'
-aliases: ["/it/info/terzo-anno/tirocinio"]
+aliases: ["/info/terzo-anno/tirocinio"]
 ---

@@ -1,6 +1,5 @@
 ---
 title: Student Card
-aliases: ["/33519/info/services/student-card"]
 bookToc: False
 weight: 7
 ---

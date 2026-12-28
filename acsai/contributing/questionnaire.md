@@ -1,6 +1,6 @@
 ---
 title: "Questionnaire"
-aliases: ['/questionnaire', '/acsai/questionnaire', '/30786/contributing/questionnaire']
+aliases: ["/questionnaire"]
 bookToC: true
 bookHidden: true
 weight: 5

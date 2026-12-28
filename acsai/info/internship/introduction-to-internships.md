@@ -1,7 +1,7 @@
 ---
 title: "Introduction to Internship"
 bookHidden: false
-aliases: ["/internship", "/acsai/internship", "/acsai/info/third-year/internship/introduction-to-internships", "/30786/info/third-year/internship/introduction-to-internships"]
+aliases: ["/internship", "/info/third-year/internship/introduction-to-internships"]
 weight: 1
 ---
 

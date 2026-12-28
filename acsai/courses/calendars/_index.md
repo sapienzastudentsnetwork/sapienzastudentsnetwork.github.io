@@ -1,6 +1,6 @@
 ---
 title: Calendars
-aliases: ['/30786/courses/calendar/', '/30786/courses/calendars']
+aliases: ["/courses/calendar"]
 bookCollapseSection: true
 weight: 2
 bookHidden: false

@@ -1,6 +1,6 @@
 ---
 title: "Secondo Anno"
-aliases: ["/orari/secondo-anno", "/it/orari/secondo-anno", "/informatica/orari/secondo-anno"]
+aliases: ["/orari/secondo-anno"]
 weight: 2
 bookCollapseSection: true
 layout: 'timetables'

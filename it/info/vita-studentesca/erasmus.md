@@ -1,6 +1,6 @@
 ---
 title: Erasmus
-aliases: ["/it/info/vita-studenti/erasmus"]
+aliases: ["/info/vita-studenti/erasmus"]
 weight: 5
 ---
 

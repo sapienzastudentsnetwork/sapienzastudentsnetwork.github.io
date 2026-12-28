@@ -1,6 +1,5 @@
 ---
 title: SapienzaSport
-aliases: ["/33519/info/services/sapienzasport"]
 weight: 6
 ---
 

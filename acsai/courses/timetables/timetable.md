@@ -1,6 +1,6 @@
 ---
 title: "Your timetable"
-aliases: ['/acsai/your-timetable', '/acsai/custom-timetable', '/30786/courses/timetables/timetable']
+aliases: ["/your-timetable", "/custom-timetable"]
 weight: 4
 layout: 'custom-timetable'
 type: 'page'

@@ -1,6 +1,6 @@
 ---
 title: "Wiki contributors"
-aliases: ['/cybersec/contributing/wiki-contributors', '/29389/contributing/contributors']
+aliases: ["/contributing/wiki-contributors"]
 contributorsKey: "cybersec"
 contributorsLanguage: "en"
 bookToC: false

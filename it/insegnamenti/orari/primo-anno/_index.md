@@ -1,6 +1,6 @@
 ---
 title: "Primo Anno"
-aliases: ["/orari/primo-anno", "/it/orari/primo-anno", "/informatica/orari/primo-anno"]
+aliases: ["/orari/primo-anno"]
 weight: 1
 bookCollapseSection: true
 layout: 'timetables'

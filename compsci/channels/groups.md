@@ -1,6 +1,6 @@
 ---
 title: "Groups"
-aliases: ['/computerscience/groups', '/compsci/groups', '/compsci/channels/gruppi', '/computerscience/whatsapp', '/compsci/whatsapp', '/compsci/channels/whatsapp', '/compsci/channels/telegram', '/29932/channels/groups']
+aliases: ["/groups", "/channels/gruppi", "/whatsapp", "/channels/whatsapp", "/channels/telegram"]
 weight: 1
 ---
 

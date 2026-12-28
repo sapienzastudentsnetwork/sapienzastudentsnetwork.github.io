@@ -1,6 +1,6 @@
 ---
 title: Calendari
-aliases: ["/it/insegnamenti/calendario"]
+aliases: ["/insegnamenti/calendario"]
 bookCollapseSection: true
 weight: 2
 bookHidden: false

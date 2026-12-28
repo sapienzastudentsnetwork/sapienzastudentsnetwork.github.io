@@ -1,6 +1,5 @@
 ---
 title: "Wiki contributors"
-aliases: ['/33519/contributing/contributors']
 contributorsKey: "datasci"
 contributorsLanguage: "en"
 bookToC: false

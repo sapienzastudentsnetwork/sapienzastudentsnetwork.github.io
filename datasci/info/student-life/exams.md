@@ -1,6 +1,5 @@
 ---
 title: Exams
-aliases: ["/33519/info/student-life/exams"]
 weight: 1
 ---
 

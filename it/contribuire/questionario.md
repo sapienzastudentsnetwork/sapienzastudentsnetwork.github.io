@@ -1,6 +1,6 @@
 ---
 title: "Questionario"
-aliases: ["/questionario", "/it/questionario"]
+aliases: ["/questionario"]
 bookToC: true
 bookHidden: true
 weight: 5

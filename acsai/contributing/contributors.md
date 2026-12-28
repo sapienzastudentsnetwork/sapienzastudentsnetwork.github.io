@@ -1,6 +1,6 @@
 ---
 title: "Wiki contributors"
-aliases: ["/acsai/contributing/wiki-contributors", "/30786/contributing/contributors"]
+aliases: ["/contributing/wiki-contributors"]
 contributorsKey: "acsai"
 contributorsLanguage: "en"
 bookToC: false

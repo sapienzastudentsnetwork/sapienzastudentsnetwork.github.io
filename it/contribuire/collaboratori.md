@@ -1,6 +1,6 @@
 ---
 title: "Collaboratori wiki"
-aliases: ["/it/contribuire/collaboratori-wiki"]
+aliases: ["/contribuire/collaboratori-wiki"]
 contributorsKey: "it"
 contributorsLanguage: "it"
 bookToC: false

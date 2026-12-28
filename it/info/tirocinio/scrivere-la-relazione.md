@@ -2,7 +2,7 @@
 title: "Scrivere la Relazione"
 bookHidden: false
 weight: 2
-aliases: ["/it/info/terzo-anno/tirocinio/scrivere-la-relazione"]
+aliases: ["/info/terzo-anno/tirocinio/scrivere-la-relazione"]
 ---
 
 # Come scrivere la Relazione di Tirocinio

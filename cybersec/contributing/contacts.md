@@ -1,6 +1,6 @@
 ---
 title: "Wiki maintainers"
-aliases: ['/cybersec/contributing/project-curators', '/29389/contributing/contacts']
+aliases: ["/contributing/project-curators"]
 bookToC: false
 weight: 2
 layout: 'cybersec'

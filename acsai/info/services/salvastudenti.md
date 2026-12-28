@@ -1,6 +1,5 @@
 ---
 title: SalvaStudenti
-aliases: ["/30786/info/services/salvastudenti"]
 weight: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Informatica - teledidattica
-aliases: ["/it/info/matricole/iscriversi-teledidattica"]
+aliases: ["/info/matricole/iscriversi-teledidattica"]
 ---
 
 # Iscrizione al CdL in Informatica (Teledidattica)

@@ -1,6 +1,6 @@
 ---
 title: "Groups"
-aliases: ['/cybersec/groups', '/cybersec/channels/gruppi', '/cybersec/whatsapp', '/cybersec/channels/whatsapp', '/cybersec/channels/telegram', '/29389/channels/groups']
+aliases: ["/groups", "/channels/gruppi", "/whatsapp", "/channels/whatsapp", "/channels/telegram"]
 weight: 1
 ---
 

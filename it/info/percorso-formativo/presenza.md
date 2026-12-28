@@ -1,7 +1,7 @@
 ---
 title: "Informatica - in presenza"
 weight: 2
-aliases: ["/info/terzo-anno/percorso-formativo/percorso-formativo", "/it/info/terzo-anno/percorso-formativo/presenza", "/it/info/terzo-anno/percorso-formativo/percorso-formativo"]
+aliases: ["/info/terzo-anno/percorso-formativo/percorso-formativo", "/info/terzo-anno/percorso-formativo/presenza"]
 ---
 
 <div class="responsive-tables" hidden></div>

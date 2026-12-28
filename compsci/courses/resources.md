@@ -1,6 +1,5 @@
 ---
 title: Study resources
-aliases: ["/33508/courses/resources"]
 weight: 5
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: "Come contribuire"
-aliases: ["/contribuire"]
 bookToC: true
 weight: 1
 ---

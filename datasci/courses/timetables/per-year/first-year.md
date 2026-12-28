@@ -1,6 +1,6 @@
 ---
 title: "First Year"
-aliases: ['/datasci/timetables/first-year', '/datasci/courses/timetables/first-year', '/33519/courses/timetables/per-year/first-year']
+aliases: ["/timetables/first-year", "/courses/timetables/first-year"]
 weight: 1
 layout: 'timetables'
 type: 'page'

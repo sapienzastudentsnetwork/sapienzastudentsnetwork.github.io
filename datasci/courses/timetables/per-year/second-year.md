@@ -1,6 +1,5 @@
 ---
 title: "Second Year"
-aliases: ['/33519/courses/timetables/per-year/second-year']
 weight: 2
 layout: 'timetables'
 type: 'page'

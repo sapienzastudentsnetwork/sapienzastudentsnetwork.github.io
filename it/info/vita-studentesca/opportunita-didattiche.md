@@ -1,6 +1,6 @@
 ---
 title: Opportunità Didattiche
-aliases: ["/it/info/vita-studenti/opportunita-didattiche"]
+aliases: ["/info/vita-studenti/opportunita-didattiche"]
 weight: 3
 ---
 

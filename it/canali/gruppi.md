@@ -1,6 +1,6 @@
 ---
 title: "Gruppi"
-aliases: ["/gruppi", "/it/gruppi", "/informatica/gruppi", "/telegram", "/it/telegram", "/it/canali/telegram", "/whatsapp", "/it/whatsapp", "/it/canali/whatsapp"]
+aliases: ["/gruppi", "/telegram", "/canali/telegram", "/whatsapp", "/canali/whatsapp"]
 weight: 1
 ---
 # Gruppi

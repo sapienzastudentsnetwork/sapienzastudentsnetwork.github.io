@@ -1,6 +1,5 @@
 ---
 title: Erasmus
-aliases: ["/33519/info/student-life/erasmus"]
 weight: 3
 bookToc: false
 ---

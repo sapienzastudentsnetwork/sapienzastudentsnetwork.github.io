@@ -1,6 +1,6 @@
 ---
 title: "Groups"
-aliases: ['/33519/groups']
+aliases: ["/groups"]
 weight: 1
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Graduation Grade
 weight: 2
-aliases: ["/30786/info/graduating/graduation-grade"]
 ---
 # Calculation of Graduation Grade
 

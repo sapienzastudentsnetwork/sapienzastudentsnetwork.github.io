@@ -1,6 +1,6 @@
 ---
 title: Risorse per studiare
-aliases: ["/it/insegnamenti/resources"]
+aliases: ["/insegnamenti/resources"]
 weight: 5
 ---
 

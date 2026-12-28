@@ -1,6 +1,5 @@
 ---
 title: "Per-year"
-aliases: ["/33519/courses/timetables/per-year"]
 weight: 1
 bookCollapseSection: true
 layout: 'timetables'

@@ -1,6 +1,6 @@
 ---
 title: "Wiki contributors"
-aliases: ['/compsci/contributing/wiki-contributors', '/29932/contributing/contributors']
+aliases: ["/contributing/wiki-contributors"]
 contributorsKey: "compsci"
 contributorsLanguage: "en"
 bookToC: false

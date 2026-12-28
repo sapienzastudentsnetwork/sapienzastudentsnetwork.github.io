@@ -1,6 +1,6 @@
 ---
 title: "Wiki maintainers"
-aliases: ['/compsci/contributing/project-curators', '/29932/contributing/contacts']
+aliases: ["/contributing/project-curators"]
 bookToC: false
 weight: 2
 layout: 'compsci'

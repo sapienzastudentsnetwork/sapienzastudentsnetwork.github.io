@@ -1,7 +1,7 @@
 ---
 title: Voto di Laurea
 weight: 2
-aliases: ["/voto-di-laurea", "/it/voto-di-laurea", "/it/laurearsi/calcolo-voto-di-laurea", "/it/laurearsi/calcolo-voto-laurea"]
+aliases: ["/voto-di-laurea", "/laurearsi/calcolo-voto-di-laurea", "/laurearsi/calcolo-voto-laurea"]
 ---
 
 # Calcolo del Voto di Laurea

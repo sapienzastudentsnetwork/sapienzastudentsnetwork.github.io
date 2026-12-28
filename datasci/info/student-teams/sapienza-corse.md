@@ -1,6 +1,5 @@
 ---
 title: Sapienza Corse
-aliases: ["/33519/info/student-teams/sapienza-corse"]
 bookHidden: true
 weight: 2
 ---

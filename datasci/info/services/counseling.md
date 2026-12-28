@@ -1,6 +1,5 @@
 ---
 title: Counseling
-aliases: ["/33519/info/services/counseling"]
 weight: 4
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Study Plan
 weight: 5
-aliases: ['/acsai/study-plan', '/30786/info/third-year/study-plan', '/acsai/info/third-year/study-plan']
+aliases: ["/study-plan", "/info/third-year/study-plan"]
 ---
 
 # ACSAI Study Plan

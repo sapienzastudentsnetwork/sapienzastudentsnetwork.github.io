@@ -1,6 +1,5 @@
 ---
 title: Timetables
-aliases: ["/30786/courses/timetables"]
 bookCollapseSection: true
 weight: 4
 type: 'page'
