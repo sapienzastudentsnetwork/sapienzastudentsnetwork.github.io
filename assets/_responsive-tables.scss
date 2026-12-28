@@ -154,3 +154,30 @@
     max-width: 10rem;
   }
 }
+
+.markdown:has(.responsive-tables) .table-responsive.thesis-examples-table table th,
+.markdown:has(.responsive-tables) .table-responsive.thesis-examples-table table td,
+.book-article:has(.responsive-tables) .table-responsive.thesis-examples-table table th,
+.book-article:has(.responsive-tables) .table-responsive.thesis-examples-table table td {
+  padding: 0.7rem 0.75rem !important;
+}
+
+.markdown:has(.responsive-tables) .table-responsive.thesis-examples-table table th:first-child,
+.markdown:has(.responsive-tables) .table-responsive.thesis-examples-table table td:first-child,
+.book-article:has(.responsive-tables) .table-responsive.thesis-examples-table table th:first-child,
+.book-article:has(.responsive-tables) .table-responsive.thesis-examples-table table td:first-child {
+  width: auto;
+  min-width: 10rem;
+  max-width: 24rem;
+}
+
+@media screen and (max-width: 768px) {
+  .markdown:has(.responsive-tables) .table-responsive.thesis-examples-table table th:first-child,
+  .markdown:has(.responsive-tables) .table-responsive.thesis-examples-table table td:first-child,
+  .book-article:has(.responsive-tables) .table-responsive.thesis-examples-table table th:first-child,
+  .book-article:has(.responsive-tables) .table-responsive.thesis-examples-table table td:first-child {
+    width: 10rem;
+    min-width: 8.5rem;
+    max-width: 10rem;
+  }
+}

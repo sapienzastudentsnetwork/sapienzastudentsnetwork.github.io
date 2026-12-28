@@ -25,6 +25,7 @@
 <p><a class="book-btn" href="https://github.com/sapienzastudentsnetwork/sapienzastudentsnetwork.github.io/issues/new?assignees=Lorenzoantonelli%2Csimbianco&amp;labels=Internship+Report&amp;projects=&amp;template=add-internship-report-it.yml&amp;title=Aggiunta+relazione+di+tirocinio" rel="noopener noreferrer" target="_blank">Aggiungi la tua relazione alla lista</a></p>
 
 {{- if gt (len $items) 0 }}
+<div class="table-responsive responsive-tables thesis-examples-table">
 <table>
   <thead>
     <tr>
@@ -49,6 +50,7 @@
     {{- end }}
   </tbody>
 </table>
+</div>
 {{- else }}
 <blockquote class="book-hint info">
   <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> Al momento non ci sono ancora elaborati caricati per questo livello. Usa il pulsante qui sopra per contribuire!
@@ -78,6 +80,7 @@
 {{- end -}}
 
 {{- if gt (len $items) 0 }}
+<div class="table-responsive responsive-tables thesis-examples-table">
 <table>
   <thead>
     <tr>
@@ -102,6 +105,7 @@
     {{- end }}
   </tbody>
 </table>
+</div>
 {{- else }}
 <blockquote class="book-hint info">
   <i class="fa-solid fa-circle-info" style="color: #74C0FC;"></i> <strong>No Master's theses have been submitted yet</strong><br><br>
