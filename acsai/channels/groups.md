@@ -18,15 +18,15 @@ The main Telegram group is dedicated to general discussions regarding **ACSAI an
 
 ### First Year (A.Y. 2026/2027)
 
-[![First Year A.Y. 2026/2027 Telegram Group](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=Telegram&logoColor=white)](https://telegram.me/SapienzaACSAI) [![First Year A.Y. 2026/2027 WhatsApp Group](https://img.shields.io/badge/-WhatsApp-128C7E?style=for-the-badge&logo=WhatsApp)](https://acsaiwf.sapienzastudents.net)
+[![First Year A.Y. 2026/2027 Telegram Group](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=Telegram&logoColor=white)](https://telegram.me/SapienzaACSAI) [![First Year A.Y. 2026/2027 WhatsApp Group](https://img.shields.io/badge/-WhatsApp-128C7E?style=for-the-badge&logo=WhatsApp)](https://wa.sapienzastudents.net/acsai-1)
 
 ### Second Year (A.Y. 2025/2026)
 
-[![Second Year A.Y. 2025/2026 Telegram Group](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/+dSkOFM61kFtlMDdk) [![Second Year A.Y. 2025/2026 WhatsApp Group](https://img.shields.io/badge/-WhatsApp-128C7E?style=for-the-badge&logo=WhatsApp)](https://chat.whatsapp.com/L7JWPCZcAsIE0cdSZSVmDW)
+[![Second Year A.Y. 2025/2026 Telegram Group](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/+dSkOFM61kFtlMDdk) [![Second Year A.Y. 2025/2026 WhatsApp Group](https://img.shields.io/badge/-WhatsApp-128C7E?style=for-the-badge&logo=WhatsApp)](https://wa.sapienzastudents.net/acsai-2)
 
 ### Third Year (A.Y. 2024/2025)
 
-[![Third Year A.Y. 2024/2025 Telegram Group](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/+TqbBK1MrzYs2ODNk) [![Third Year A.Y. 2024/2025 WhatsApp Group](https://img.shields.io/badge/-WhatsApp-128C7E?style=for-the-badge&logo=WhatsApp)](https://chat.whatsapp.com/HtilX5kymav6P24wZUqNZF)
+[![Third Year A.Y. 2024/2025 Telegram Group](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/+TqbBK1MrzYs2ODNk) [![Third Year A.Y. 2024/2025 WhatsApp Group](https://img.shields.io/badge/-WhatsApp-128C7E?style=for-the-badge&logo=WhatsApp)](https://wa.sapienzastudents.net/acsai-3)
 
 ## Teaching groups
 
