@@ -44,17 +44,24 @@ jobs:
           && sudo dpkg -i ${{ runner.temp }}/hugo.deb          
       - name: Install Dart Sass
         run: |
-          # Fetch the latest release tag from GitHub API
-          LATEST_SASS_VERSION=$(curl --silent "https://api.github.com/repos/sass/dart-sass/releases/latest" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+          set -euo pipefail
+          # Resolve the latest release tag via GitHub's /releases/latest redirect (no API token or rate limit)
+          LATEST_URL=$(curl -fsSLI -o /dev/null -w '%{url_effective}' "https://github.com/sass/dart-sass/releases/latest")
+          LATEST_SASS_VERSION="${LATEST_URL##*/}"
+          if [[ ! "$LATEST_SASS_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Unexpected Dart Sass version resolved: ${LATEST_SASS_VERSION}" >&2
+            exit 1
+          fi
           # Download the latest Dart Sass version
-          wget https://github.com/sass/dart-sass/releases/download/${LATEST_SASS_VERSION}/dart-sass-${LATEST_SASS_VERSION}-linux-x64.tar.gz \
-          -O ${{ runner.temp }}/dart-sass.tar.gz
+          wget "https://github.com/sass/dart-sass/releases/download/${LATEST_SASS_VERSION}/dart-sass-${LATEST_SASS_VERSION}-linux-x64.tar.gz" \
+            -O "${{ runner.temp }}/dart-sass.tar.gz"
           # Extract Dart Sass
-          tar -xzf ${{ runner.temp }}/dart-sass.tar.gz -C ${{ runner.temp }}
+          tar -xzf "${{ runner.temp }}/dart-sass.tar.gz" -C "${{ runner.temp }}"
           # Move Dart Sass to a directory in the PATH
-          sudo mv ${{ runner.temp }}/dart-sass /usr/local/bin/dart-sass
+          sudo mv "${{ runner.temp }}/dart-sass" /usr/local/bin/dart-sass
           # Create a symbolic link to make sass command available globally
-          sudo ln -s /usr/local/bin/dart-sass/sass /usr/local/bin/sass
+          sudo ln -sf /usr/local/bin/dart-sass/sass /usr/local/bin/sass
+          sass --version
       - name: Checkout
         uses: actions/checkout@v4
         with:
