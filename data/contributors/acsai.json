@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T11:13:49Z",
-  "source_commit": "b5283ab71acf451cb703b108a016a32e210f8d7e",
+  "generated_at": "2026-12-31T11:11:18Z",
+  "source_commit": "09dcc7a1f4331463309d0fc8831a088287f07f4a",
   "contributors": [
     {
       "name": "matypist",
@@ -8,10 +8,10 @@
       "avatar": "https://avatars.githubusercontent.com/u/69389461?v=4",
       "initials": "M",
       "unresolved": false,
-      "commits": 185,
-      "additions": 2311,
-      "deletions": 2842,
-      "effective_lines": 5153,
+      "commits": 186,
+      "additions": 2314,
+      "deletions": 2845,
+      "effective_lines": 5159,
       "score": 100.0,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "additions": 2833,
       "deletions": 1380,
       "effective_lines": 4213,
-      "score": 88.4,
+      "score": 88.3,
       "rank": 2
     },
     {
@@ -38,7 +38,7 @@
       "additions": 382,
       "deletions": 394,
       "effective_lines": 776,
-      "score": 71.4,
+      "score": 71.3,
       "rank": 3
     },
     {
