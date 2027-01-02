@@ -22,7 +22,7 @@ Il voto di laurea viene deciso dalla Commissione di Laurea sulla base della prov
 
 ## Media Ponderata
 
-La media ponderata dei voti degli esami è espressa in centodecimi. La formula per calcolare la media ponderata è:
+La media ponderata dei voti degli esami si calcola in trentesimi, dando a ogni voto un peso pari ai CFU dell'esame:
 
 $$
 \text{Media Ponderata} = \frac{\sum (\text{Voto Esame} \times \text{CFU})}{\sum \text{CFU}}
@@ -31,6 +31,26 @@ $$
 Dove:
 - \(\text{Voto Esame}\) è il voto ottenuto in ciascun esame
 - \(\text{CFU}\) è il numero di crediti formativi universitari associati a ciascun esame
+
+Per ottenere il voto di partenza in centodecimi si moltiplica la media per 110 e si divide per 30:
+
+$$
+\text{Voto di Partenza} = \text{Media Ponderata} \times \frac{110}{30}
+$$
+
+| Media ponderata (su 30) | Voto di partenza (su 110) |
+| --- | --- |
+| 24 | 88,00 |
+| 25 | 91,67 |
+| 26 | 95,33 |
+| 27 | 99,00 |
+| 28 | 102,67 |
+| 29 | 106,33 |
+| 30 | 110,00 |
+
+Ad esempio, un 28 da 9 CFU e un 24 da 6 CFU danno una media di (28 × 9 + 24 × 6) / 15 = 26,4, cioè un voto di partenza di 96,8 su 110.
+
+Il calcolatore più in basso chiede la media in trentesimi. Se non la conosci, puoi ricavarla da voti e CFU con il [calcolatore di media ponderata di CalcolaPro](https://calcolapro.com/calcolo-media-ponderata/).
 
 ## Incremento per la Laurea Triennale in Informatica
 
@@ -58,7 +78,7 @@ La Commissione può decidere di assegnare la lode (110 e lode) per premiare risu
 
 ## Esempio di Calcolo
 
-Supponiamo che tu abbia una media ponderata di 102/110 e che tu soddisfi i seguenti criteri per la Laurea Triennale in Informatica:
+Supponiamo che tu abbia un voto di partenza di 102/110 (media ponderata di circa 27,8/30) e che tu soddisfi i seguenti criteri per la Laurea Triennale in Informatica:
 
 - Valutazione della relazione di tirocinio: 8 punti
 - Laurea entro la durata legale del corso: 3 punti
